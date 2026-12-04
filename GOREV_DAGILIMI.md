@@ -129,13 +129,15 @@ Kampüs fotoğrafları ve etiketleri herkes için en geç **12 Aralık**.
 
 ## 5. Sunum (10-15 dk, 10-15 slayt): herkes kendi bölümünü anlatır
 
-Herkes kendi yaptığı işi anlatır; süreler eşit (~5 dk, 4-5 slayt).
+Herkes kendi yaptığı işi anlatır; kişi başı süre eşit (~5 dk, 4-5 slayt). Cihangir'in bölümü
+yöntem sırasına uymak için ikiye ayrıldı (M2 yöntemlerle, hata analizi sonuçlardan sonra).
 
 | Sıra | Konuşan | Slaytlar | Süre |
 |---|---|---|---|
 | 1 | **Gürsel** | Problem ve araştırma sorusu, ilgili çalışmalar, veri setleri ve split, değerlendirme protokolü, M1 | ~5 dk |
-| 2 | **Cihangir** | M2: Hough dörtgen arama, kadraj dışı köşe; hata analizi: nerede bozuluyor? (galeri); sonuç | ~5 dk |
+| 2 | **Cihangir** | M2: Hough dörtgen arama, kadraj dışı köşe | ~2 dk |
 | 3 | **Barlas** | M3 ve M4, genel sonuç tablosu (4 yöntem × 3 set) ve CPU süreleri, canlı demo | ~5 dk |
+| 4 | **Cihangir** | Hata analizi: nerede bozuluyor? (galeri), sonuç | ~3 dk |
 
 Herkes kendi bölümündeki sorulara cevap verir. Slaytlar **17 Aralık**'ta birleştirilip bir kez prova edilir.
 
