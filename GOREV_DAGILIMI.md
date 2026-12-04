@@ -13,21 +13,26 @@
 
 ## 1. Özet tablo
 
-| Kişi | Kod | Rapor bölümü | Sunum bölümü |
+Proposal'ın 7. bölümündeki (Project schedule) alt görevler üç eşit parçaya bölündü.
+Proposal'da "Responsible" sütunu boştu; alt görevler ve yöntemler aynı kaldı, sadece sahipleri yazıldı.
+
+| Kişi | Proposal alt görevleri | Rapor bölümü | Sunum bölümü (~5 dk) |
 |---|---|---|---|
-| **Gürsel** | Veri yükleyiciler, split, değerlendirme kodu, **M1 (kontur)** | Data, Evaluation Protocol, M1, genel sonuç tablosu | Veri + protokol + M1 + genel sonuçlar |
-| **Cihangir** | **M2 (Hough dörtgen arama)**, eşik ayarı, duyarlılık analizi | M2, hata analizi (klasik yöntemler) | M2 + hata galerisi |
-| **Barlas** | **M3 (segmentasyon) + M4 (köşe heatmap)**, CPU süre ölçümü, demo | Introduction, Related Work, M3/M4, Conclusion, birleştirme | Giriş + M3/M4 + demo + sonuç |
-| **Hepimiz** | Kampüs seti: kişi başı ~30 fotoğraf + köşe etiketleme | Acknowledgement (katkı + AI beyanı) | — |
+| **Gürsel** | Literature and protocol · Data pipeline · Evaluation code and **M1** | Introduction, Related Work, Data, Evaluation Protocol, M1 | Problem, veri, protokol, M1 |
+| **Cihangir** | **M2** Hough search · Error analysis and figures | M2, hata analizi, Conclusion | M2, nerede bozuluyor (galeri), sonuç |
+| **Barlas** | **M3** segmentation · **M4** corner heatmaps · Full evaluation (CPU timing) | M3, M4, genel sonuç tablosu, CPU süresi | M3/M4, genel sonuçlar, demo |
+| **Hepimiz** | Campus set (kişi başı ~50 fotoğraf + etiket) · Slides · Submission | Acknowledgement (katkı + AI beyanı) | — |
 
 ---
 
 ## 2. Kişi bazında görevler
 
-### Gürsel: Altyapı + M1
+### Gürsel: Literatür ve protokol, altyapı, M1
 
 Herkes bu altyapıyı kullanacağı için **ilk başlaması gereken iş** bu.
 
+- [ ] **Literatür ve protokol:** kaynaklar [1]–[10]; split, metrikler ve girdi boyutunun
+      (384 px) kesinleştirilmesi
 - [ ] **Veri yükleyiciler**
   - SmartDoc 2015 Challenge 1: videolardan kareler + kare başına 4 köşe
   - MIDV-500: klip başına ~30 kare (tamamı gerekmez) + köşe etiketleri
@@ -42,12 +47,11 @@ Herkes bu altyapıyı kullanacağı için **ilk başlaması gereken iş** bu.
   - Kare başına CPU süresi
   - Ortak düzleştirme adımı: 4 köşe → homografi → sayfa gerçek en-boy oranında
 - [ ] **M1 (kontur baseline):** Canny → morfolojik kapama → en büyük konveks kontur → 4 köşe
-- [ ] Genel sonuç tablosu: 4 yöntem × 3 test seti
 
 **Bitti sayılır:** Herhangi bir yöntem `(görüntü) → 4 köşe` fonksiyonu verdiğinde tek komutla
 üç test setinde tüm metrikler çıkıyor.
 
-### Cihangir: M2
+### Cihangir: M2, hata analizi
 
 - [ ] **M2 (Hough dörtgen arama):** Canny → `HoughLinesP` → çizgileri yaklaşık yatay/dikey
       gruplara ayır → yönelim başına en güçlü çizgileri tut, açı ve ofsete göre birbirine çok
@@ -60,27 +64,31 @@ Herkes bu altyapıyı kullanacağı için **ilk başlaması gereken iş** bu.
       tablolar + tipik hata örnekleri galerisi (düşük kontrast, dağınık arka plan, el,
       bulanıklık, kadraj dışı köşe). En az 3 hata türü örnekle gösterilmeli.
 
+- [ ] Raporun **Conclusion** bölümü (hata analizinden çıkan sonuçlar)
+
 **Bitti sayılır:** M2 üç test setinde çalışıyor, süresi makul, hata galerisi hazır.
 
-### Barlas: M3 + M4, süre ölçümü, birleştirme
+### Barlas: M3 + M4, tam değerlendirme ve süre ölçümü
 
 - [ ] **M3 (segmentasyon):** U-Net + ImageNet ön eğitimli MobileNetV3 encoder, sayfa maskesi
       tahmini, maskeye dörtgen oturtma. Colab, 384 px girdi, 3 seed.
 - [ ] **M4 (köşe heatmap):** Aynı encoder + 4 kanallı heatmap başlığı, soft-argmax ile köşe.
       Colab, 3 seed.
 - [ ] Öğrenen modeller için ortalama ± std (3 seed)
+- [ ] **Tam değerlendirme:** 4 yöntem × 3 test seti koşusu, genel sonuç tablosu
 - [ ] **CPU süre ölçümü:** 4 yöntem aynı laptopta, aynı koşulda; model boyutları
 - [ ] **Demo:** telefon fotoğrafından düzleştirilmiş taramaya
-- [ ] Raporun birleştirilmesi, IEEE formatı, kaynakça
 
 **Bitti sayılır:** M3 SmartDoc testinde JI ≥ 0.95; M3/M4 üç test setinde değerlendirilmiş.
 
-### Hepimiz: Kampüs seti
+### Hepimiz: Kampüs seti, slaytlar, teslim
 
-- [ ] Kişi başı ~30 fotoğraf: kampüste farklı yüzeylerde (masa, zemin, duvar, dağınık masa)
+- [ ] Kişi başı ~50 fotoğraf: kampüste farklı yüzeylerde (masa, zemin, duvar, dağınık masa)
       kişisel bilgi içermeyen belgeler. **Kadrajda insan olmasın.**
 - [ ] Kendi fotoğraflarının 4 köşesini etiketle (sırası: sol üst, sağ üst, sağ alt, sol alt)
-- [ ] Toplam hedef ~150 fotoğraf; sıkışırsak 80.
+- [ ] Toplam hedef ~150 fotoğraf; sıkışırsak 80 (kişi başı ~27).
+- [ ] Herkes kendi slaytlarını hazırlar; rapor ve slaytlar 17 Aralık'ta birlikte birleştirilir.
+- [ ] Rapor (IEEE formatı) + kod ZIP'i + README birlikte kontrol edilip 18 Aralık'ta LMS'e yüklenir.
 
 ---
 
@@ -88,13 +96,14 @@ Herkes bu altyapıyı kullanacağı için **ilk başlaması gereken iş** bu.
 
 | Tarih | Gürsel | Cihangir | Barlas |
 |---|---|---|---|
-| **4-5 Ara** | SmartDoc indirme, yükleyicilere başla | M2'ye başla | İş bölümü, repo |
+| **4-5 Ara** | Literatür ve protokol, SmartDoc indirme, yükleyicilere başla | M2'ye başla | İş bölümü, repo |
 | **5-8 Ara** | Değerlendirme kodu + M1 | M2 ilk sürüm | Kampüs fotoğrafları, Colab iskeleti *(9 Ara CS 321 teslimi)* |
 | **10-12 Ara** | MIDV-500 + kampüs yükleyicisi, M1 tüm setlerde | M2 ayarı (validation) | M3 eğitimi → M4 eğitimi |
-| **13-14 Ara** | **Kod dondurma.** 4 yöntem × 3 test setinde tam değerlendirme | ← | CPU süre ölçümü |
-| **15 Ara** | Genel sonuç tablosu | Hata tabloları + galeri | Demo |
-| **16 Ara** | Kendi rapor bölümlerinin taslağı | ← | Giriş + birleştirme |
-| **17 Ara** | Kendi slaytları | Kendi slaytları | Slaytların birleştirilmesi, prova |
+| **13-14 Ara** | **Kod dondurma.** Değerlendirme kodu desteği | M2 son hali | 4 yöntem × 3 test setinde tam değerlendirme, CPU süre ölçümü |
+| **15 Ara** | Introduction + Related Work taslağı | Hata tabloları + galeri | Genel sonuç tablosu, demo |
+| **16 Ara** | Kendi rapor bölümleri | Kendi rapor bölümleri + Conclusion | Kendi rapor bölümleri |
+| **17 Ara** | Kendi slaytları | Kendi slaytları | Kendi slaytları |
+| **17 Ara akşam** | **Hepimiz:** rapor ve slaytların birleştirilmesi, prova | | |
 | **18 Ara** | **Rapor + kod ZIP'i LMS'e** | | |
 
 Kampüs fotoğrafları ve etiketleri herkes için en geç **12 Aralık**.
@@ -105,30 +114,28 @@ Kampüs fotoğrafları ve etiketleri herkes için en geç **12 Aralık**.
 
 | Bölüm | Yazan |
 |---|---|
-| Abstract, Introduction, Related Work | Barlas |
+| Introduction, Related Work | Gürsel |
 | Data, Evaluation Protocol | Gürsel |
 | Methods: M1 | Gürsel |
 | Methods: M2 | Cihangir |
 | Methods: M3, M4 | Barlas |
-| Results: genel tablo | Gürsel |
+| Results: genel tablo, CPU süresi | Barlas |
 | Results: hata analizi ve galeri | Cihangir |
-| Results: CPU süresi | Barlas |
-| Conclusion | Barlas |
+| Conclusion | Cihangir |
+| Abstract | Hepimiz, birleştirme sırasında |
 | **Acknowledgement** (zorunlu: kim ne yaptı + AI kullanım beyanı) | Herkes kendi satırını yazar |
 
 ---
 
 ## 5. Sunum (10-15 dk, 10-15 slayt): herkes kendi bölümünü anlatır
 
+Herkes kendi yaptığı işi anlatır; süreler eşit (~5 dk, 4-5 slayt).
+
 | Sıra | Konuşan | Slaytlar | Süre |
 |---|---|---|---|
-| 1 | **Barlas** | Problem ve motivasyon, araştırma sorusu, ilgili çalışmalar (2-3 slayt) | ~2 dk |
-| 2 | **Gürsel** | Veri setleri, split, değerlendirme protokolü, M1 (3 slayt) | ~3 dk |
-| 3 | **Cihangir** | M2: Hough dörtgen arama, kadraj dışı köşe (2 slayt) | ~2,5 dk |
-| 4 | **Barlas** | M3 ve M4 (2 slayt) | ~2,5 dk |
-| 5 | **Gürsel** | Genel sonuç tablosu: 4 yöntem × 3 set (1 slayt) | ~1,5 dk |
-| 6 | **Cihangir** | Hata analizi: nerede bozuluyor? Galeri (2 slayt) | ~2 dk |
-| 7 | **Barlas** | Canlı demo + sonuç (1-2 slayt) | ~1,5 dk |
+| 1 | **Gürsel** | Problem ve araştırma sorusu, ilgili çalışmalar, veri setleri ve split, değerlendirme protokolü, M1 | ~5 dk |
+| 2 | **Cihangir** | M2: Hough dörtgen arama, kadraj dışı köşe; hata analizi: nerede bozuluyor? (galeri); sonuç | ~5 dk |
+| 3 | **Barlas** | M3 ve M4, genel sonuç tablosu (4 yöntem × 3 set) ve CPU süreleri, canlı demo | ~5 dk |
 
 Herkes kendi bölümündeki sorulara cevap verir. Slaytlar **17 Aralık**'ta birleştirilip bir kez prova edilir.
 
