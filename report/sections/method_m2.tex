@@ -1,0 +1,83 @@
+\section{M2: Hough Quadrilateral Search}
+\label{sec:m2}
+
+\Mone needs a single closed outline, so a page border broken by a finger,
+glare or the image boundary is easily lost. \Mtwo instead looks for four
+straight lines, which can be found from partial evidence, and takes the page
+corners as their intersections. It is a simplified version of the
+quadrilateral search of Tropin et~al.\ \cite{tropin2021hough}, built on the
+probabilistic Hough transform \cite{duda1972hough}, and has no learned
+parameters.
+
+\subsection{Pipeline}
+
+The image is downscaled to a longer side of at most 640 pixels, converted to
+grayscale and smoothed with a $5\times5$ Gaussian. Canny edges
+\cite{canny1986} are computed with the lower threshold at half of the upper
+threshold $t_{\mathrm{c}}$, as in \Mone. The probabilistic Hough transform
+with accumulator threshold $t_{\mathrm{h}}$ extracts line segments (minimum
+length 5\%, maximum gap 0.5\% of the longer side), and the 300 longest are
+kept.
+
+\paragraph{Line families and merging}
+Under perspective and rotation the two pairs of page sides are neither
+parallel nor aligned with the image axes. We therefore split the segments
+into two families by a length-weighted 2-means clustering of their doubled
+orientation angles. Within a family, segments that differ by less than
+$3^\circ$ in direction and 1\% of the image diagonal in offset are merged
+into one line. Its strength is the length covered by its segments, counted
+once where they overlap; summing lengths would let the two edges of a thin
+dark rule outrank the page border. The 16 strongest lines per family are
+kept and refitted to the nearby edge pixels whose gradient is close to the
+line normal.
+
+\paragraph{Candidates and score}
+Every pair of lines from one family combined with every pair from the other
+gives a candidate quadrilateral (at most 14{,}400). Corners may lie up to
+25\% of the image size outside the image, so a page that leaves the frame
+can still be described. Candidates are rejected if they are not convex, have
+a corner angle below $30^\circ$, cover less than 5\% of the image, or have a
+side with too little visible length or edge support. A sample on a side
+supports it if a Canny edge pixel within 2 pixels along the normal has a
+gradient direction within $20^\circ$ of the side normal, which ignores most
+text and texture edges. The edge support $s$ is the number of supported
+samples divided by the number of visible samples plus half the number
+outside the image, so that a candidate lying mostly outside cannot win. The
+score is
+\begin{equation}
+  s \cdot a^{1/4} \cdot \bigl(1 - \tfrac{1}{2}\,\overline{|\cos\alpha|}\bigr),
+\end{equation}
+where $a$ is the candidate area as a fraction of the image and
+$\overline{|\cos\alpha|}$ the mean absolute cosine of its corner angles. The
+best candidate gives the corners; if none survives, \Mtwo reports no
+detection.
+
+\subsection{Thresholds}
+
+As for \Mone, two thresholds control most of the behaviour: $t_{\mathrm{c}}$
+decides which gradients become edges, and $t_{\mathrm{h}}$ how many votes a
+segment needs. A low $t_{\mathrm{h}}$ returns many short segments from text
+and texture, which raises the chance of a wrong candidate; a high one can
+drop a weak page border. All other constants were fixed during development.
+We select the two thresholds by grid search over
+$t_{\mathrm{c}}\in\{10,15,20,30,40,50,75,100,150\}$ and
+$t_{\mathrm{h}}\in\{10,20,30,40,50,60,80,100\}$, maximizing the mean
+$\JIdoc$ on every tenth SmartDoc validation frame (505 frames). The selected
+pair is $t_{\mathrm{c}}=30$, $t_{\mathrm{h}}=50$ (mean $\JIdoc$ 0.800, no
+detection in 24 frames).
+
+Fig.~\ref{fig:m2sens} varies each threshold with the other fixed. The score
+is flat for $t_{\mathrm{c}}$ between 15 and 30 (0.779 to 0.800) and falls on
+both sides (0.665 at 10, 0.644 at 100), mostly through missed detections.
+It changes little for $t_{\mathrm{h}}$ up to 60 but breaks down above it
+(0.558 at 80, 0.150 at 100). \Mtwo is much less sensitive than \Mone to a
+low Canny threshold: at $t_{\mathrm{c}}=10$ \Mone drops from 0.804 to 0.195.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/m2_sensitivity.png}
+\caption{Sensitivity of \Mtwo on 505 SmartDoc validation frames. Each panel
+varies one threshold while the other stays at its selected value (dotted
+line).}
+\label{fig:m2sens}
+\end{figure}

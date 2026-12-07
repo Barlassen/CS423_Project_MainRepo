@@ -1,0 +1,47 @@
+\section{Introduction}
+\label{sec:intro}
+
+Scanning a page with a phone camera starts by finding the four corners of the
+page. A homography then maps the page to a
+fronto-parallel rectangle on which binarization and OCR operate, so a corner
+error of a few percent of the page diagonal cuts off or distorts text near
+the border.
+
+Two families of methods solve this problem. Classical pipelines detect edges
+\cite{canny1986}, group them into straight lines, for example with the Hough
+transform \cite{duda1972hough}, and select the quadrilateral that best
+explains the edge evidence \cite{tropin2021hough}. They need no training data
+and run cheaply on the device, but assume a visible, straight page border and
+a background less structured than the page. Learned methods regress the
+corners or segment the page with a convolutional network
+\cite{wu2022ldrnet,dasneves2020hupagescan}. On the SmartDoc 2015 benchmark
+\cite{burie2015smartdoc} they report Jaccard indices of 0.985 to 0.992, and
+LDRNet reports 0.986 on the occluded background 05, where the best 2015
+entries fell to 0.86 and below \cite{wu2022ldrnet,burie2015smartdoc}.
+
+Two questions remain open: which capture conditions (clutter, a hand, a page
+that leaves the frame, low contrast) break the classical assumptions, and
+whether a learned model trained on one dataset fails in the same places; and
+how accuracy and cost compare under one set of metrics and hardware.
+
+We compare four corner detectors under one protocol. Two are classical: a contour baseline (\Mone) and a simplified
+version of the Hough-based quadrilateral search of Tropin et~al.\
+\cite{tropin2021hough} (\Mtwo). Two are learned and share an
+ImageNet-pretrained MobileNetV3 encoder \cite{howard2019mobilenetv3}: a U-Net
+\cite{ronneberger2015unet} that segments the page and fits a quadrilateral to
+the mask (\Mthree), and a network that predicts one heatmap per corner, in the
+spirit of stacked hourglass networks \cite{newell2016hourglass} (\Mfour). A
+shared homography step rectifies the page, with the aspect ratio estimated
+from the four corners \cite{zhang2007whiteboard}.
+
+The learned models are trained only on SmartDoc documents not used for
+testing, and the classical thresholds are tuned on a separate validation
+document. Every method is tested on held-out SmartDoc documents, on a subset
+of MIDV-500 identity documents \cite{arlazarov2019midv500} that covers all of
+its capture conditions, and on phone photos taken on our campus. We report overlap,
+corner error, CPU time and model size, and group the failures by capture
+condition.
+
+Section~\ref{sec:related} reviews related work, Section~\ref{sec:data}
+describes the data and Section~\ref{sec:protocol} the evaluation protocol;
+the methods follow from Section~\ref{sec:m1} on.
