@@ -1,7 +1,7 @@
 # İlerleme günlüğü
 
 Ne planladık, ne konuştuk, ne yaptık. En yeni kayıt en üstte.
-Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Teslim reposu: https://github.com/Barlassen/CS423-DocLoc
+Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anlatim/) · Teslim reposu: https://github.com/Barlassen/CS423-DocLoc
 
 ## Durum
 
@@ -17,6 +17,7 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Teslim reposu: https://githu
 
 ## 12 Aralık
 
+- **Anlatımların tam metni eklendi:** [anlatim/](anlatim/) (Bölüm 1 hazır). `notlar/` altında kısa özetler duruyor.
 - **Anlatım serisi başladı:** 14 bölümlük plan → [notlar/00-anlatim-plani.md](notlar/00-anlatim-plani.md).
   Bölüm 1 (problem) → [notlar/02-bolum-1-problem.md](notlar/02-bolum-1-problem.md)
 - **Commit zinciri başladı.** Teslim reposu `CS423-DocLoc` açıldı. Barlas A1 (README, .gitignore)
