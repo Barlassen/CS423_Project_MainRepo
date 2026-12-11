@@ -17,6 +17,8 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Teslim reposu: https://githu
 
 ## 12 Aralık
 
+- **Anlatım serisi başladı:** 14 bölümlük plan → [notlar/00-anlatim-plani.md](notlar/00-anlatim-plani.md).
+  Bölüm 1 (problem) → [notlar/02-bolum-1-problem.md](notlar/02-bolum-1-problem.md)
 - **Commit zinciri başladı.** Teslim reposu `CS423-DocLoc` açıldı. Barlas A1 (README, .gitignore)
   ve A2 (proposal, görev dağılımı) commit'lerini attı. Sıradaki: Gürsel B1.
 - **Oturum O1, genel resim:** problem, veri, dört yöntem ve sonuçların özeti →
