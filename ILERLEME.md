@@ -1,0 +1,33 @@
+# İlerleme günlüğü
+
+Ne planladık, ne konuştuk, ne yaptık. En yeni kayıt en üstte.
+Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Teslim reposu: https://github.com/Barlassen/CS423-DocLoc
+
+## Durum
+
+| Dalga | Sahibi | Durum |
+|---|---|---|
+| A — İskelet | Barlas | ✅ A1, A2 |
+| B — Altyapı | Gürsel | Sırada (B1'den başlar) |
+| C — Yöntemler | Üçümüz | B7 bekleniyor |
+| D — Tam değerlendirme | Barlas | — |
+| E — Analiz | Cihangir | — |
+| F — Rapor | Sırayla | — |
+| Sunum | Hepimiz | — |
+
+## 12 Aralık
+
+- **Commit zinciri başladı.** Teslim reposu `CS423-DocLoc` açıldı. Barlas A1 (README, .gitignore)
+  ve A2 (proposal, görev dağılımı) commit'lerini attı. Sıradaki: Gürsel B1.
+- **Oturum O1, genel resim:** problem, veri, dört yöntem ve sonuçların özeti →
+  [notlar/01-genel-resim.md](notlar/01-genel-resim.md)
+- **Plan:** commit sırası, rapor, sunum ve AI beyanı planı yazıldı, dört repoya gönderildi
+  (`COMMIT_PLANI.md`). Bu repodaki kopya güncel tutulur.
+- **Kararlar:**
+  - Herkes kendi hesabından, plandaki sırayla, parça parça commit atar.
+  - Kampüs seti fotoğrafları çekilemiyor → kapsamdan çıkarılıyor. Rapor ve tablolar iki test
+    setine (SmartDoc test, MIDV-500) iner. Ayrıntısı sonraki bir oturumda konuşulacak.
+  - AI beyanı: bir öğrencinin zorlanıp AI'a danışacağı yerler (kişi başı maddeler planda).
+  - Sunum yapılacak; konuşma sırası Gürsel → Cihangir (M2) → Barlas → Cihangir (hata analizi).
+- **Bekleyenler:** Gürsel ve Cihangir'in soyadı ve öğrenci numarası (kapak için) ·
+  Gürsel ve Cihangir'in `CS423-DocLoc`'a collaborator eklenmesi.

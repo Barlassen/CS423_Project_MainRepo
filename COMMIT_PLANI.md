@@ -70,7 +70,7 @@ Her kişi kendi dalgasına başlamadan önce **kendi kısmının anlama oturumun
 
 ### Kurallar
 
-- Repo: Barlas açar (ör. `CS423_DocLocalization`), Gürsel ve Cihangir'i collaborator ekler.
+- Repo: **https://github.com/Barlassen/CS423-DocLoc** (Barlas açtı). Gürsel ve Cihangir collaborator eklenir.
 - Herkes kendi bilgisayarında, kendi hesabıyla: `git config user.name` / `user.email` kendi bilgisi.
 - **Her commit'ten önce `git pull --rebase`**, sonra commit, hemen push. Aynı dosyaya iki kişi
   aynı anda dokunmaz; ortak dosyalar (`pyproject.toml`, `requirements.txt`, `README.md`) sırayla.
@@ -95,8 +95,8 @@ slides/             sunum PDF'i
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| A1 | Barlas | Initialize repository with README and gitignore | `README.md` (başlık + ekip), `.gitignore` |
-| A2 | Barlas | Add project proposal and task allocation | `docs/CS423_Proposal.pdf`, `docs/task_allocation.md` |
+| A1 ✅ | Barlas | Initialize repository with README and gitignore | `README.md` (başlık + ekip), `.gitignore` |
+| A2 ✅ | Barlas | Add project proposal and task allocation | `docs/CS423_Proposal.pdf`, `docs/task_allocation.md` |
 
 ### Dalga B — Altyapı (Gürsel) · herkes bunu bekler
 
