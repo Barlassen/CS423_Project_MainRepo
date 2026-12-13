@@ -8,12 +8,20 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | Dalga | Sahibi | Durum |
 |---|---|---|
 | A — İskelet | Barlas | ✅ A1, A2 |
-| B — Altyapı | Gürsel | Sırada (B1'den başlar) |
+| B — Altyapı | Gürsel | **Sırada.** Dosyalar hazır: [paketler/gursel](paketler/gursel/README.md) |
 | C — Yöntemler | Üçümüz | B7 bekleniyor |
 | D — Tam değerlendirme | Barlas | — |
 | E — Analiz | Cihangir | — |
 | F — Rapor | Sırayla | — |
 | Sunum | Hepimiz | — |
+
+## 13 Aralık
+
+- **Gürsel'in B1-B8 paketleri hazır:** [paketler/gursel](paketler/gursel/README.md). Her adım temiz bir
+  kopyada sırayla denendi, testler geçti. M1'in sonuçları 818 test karesinde eskisiyle birebir aynı.
+- Kampüs seti bu dosyalardan çıkarıldı; protokolde tek cümleyle belirtildi.
+- Planda küçük düzeltme: `api.py` B7'den B1'e alındı, çünkü diğer dosyalar ona bağlı.
+- Sıra: Gürsel B1-B8. Cihangir ve Barlas B7'yi bekliyor.
 
 ## 12 Aralık
 

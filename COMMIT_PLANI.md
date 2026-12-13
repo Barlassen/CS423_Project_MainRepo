@@ -100,15 +100,17 @@ slides/             sunum PDF'i
 
 ### Dalga B — Altyapı (Gürsel) · herkes bunu bekler
 
+Dosyalar ve komutlar MainRepo'da hazır: `paketler/gursel/README.md`.
+
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| B1 | Gürsel | Add package setup and core dependencies | `pyproject.toml`, `requirements.txt`, `docloc_core/__init__.py` |
+| B1 | Gürsel | Add package setup and shared types | `pyproject.toml`, `requirements.txt`, `docloc_core/__init__.py`, `docloc_core/api.py`, `tests/test_api.py`, README "Installation" |
 | B2 | Gürsel | Add dataset download script | `scripts/download_data.sh`, README "Data" bölümü |
-| B3 | Gürsel | Add SmartDoc and MIDV-500 loaders with document-level split | `docloc_core/data.py`, `scripts/prepare_smartdoc.py`, `scripts/prepare_midv500.py`, `tests/test_data.py` |
+| B3 | Gürsel | Add SmartDoc and MIDV-500 loaders with page-level split | `docloc_core/data.py`, `scripts/prepare_smartdoc.py`, `scripts/prepare_midv500.py`, `tests/test_data.py`, README hazırlık adımı |
 | B4 | Gürsel | Add dataset statistics | `scripts/dataset_stats.py`, `results/data_counts.json` |
-| B5 | Gürsel | Add JI and corner error metrics | `docloc_core/metrics.py`, `tests/test_metrics.py` |
-| B6 | Gürsel | Add shared rectification step | `docloc_core/rectify.py` |
-| B7 🔒 | Gürsel | Add method interface and evaluation runner | `docloc_core/api.py`, `docloc_core/evaluate.py`, `docloc_core/methods/__init__.py`, `tests/test_api.py`, `tests/test_evaluate.py` |
+| B5 | Gürsel | Add Jaccard index and corner error metrics | `docloc_core/metrics.py`, `tests/test_metrics.py` |
+| B6 | Gürsel | Add page rectification from four corners | `docloc_core/rectify.py`, `tests/test_rectify.py` |
+| B7 🔒 | Gürsel | Add evaluation runner | `docloc_core/evaluate.py`, `docloc_core/methods/__init__.py`, `tests/test_evaluate.py` |
 | B8 | Gürsel | Document the evaluation protocol | `docs/protocol.md` |
 
 ### Dalga C — Yöntemler (B7'den sonra, üçü paralel)
