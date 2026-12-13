@@ -9,14 +9,20 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 |---|---|---|
 | A — İskelet | Barlas | ✅ A1, A2 |
 | B — Altyapı | Gürsel | **Sırada.** Dosyalar hazır: [paketler/gursel](paketler/gursel/README.md) |
-| C — Yöntemler | Üçümüz | B7 bekleniyor |
-| D — Tam değerlendirme | Barlas | — |
-| E — Analiz | Cihangir | — |
+| C — Yöntemler | Üçümüz | Dosyalar hazır, B7 bekleniyor: [Gürsel](paketler/gursel/README.md) · [Cihangir](paketler/cihangir/README.md) · [Barlas](paketler/barlas/README.md) |
+| D — Tam değerlendirme | Barlas | Dosyalar hazır, C3 ve C6 bekleniyor |
+| E — Analiz | Cihangir | Dosyalar hazır, D2 bekleniyor |
 | F — Rapor | Sırayla | — |
 | Sunum | Hepimiz | — |
 
 ## 13 Aralık
 
+- **Herkesin kod commit'leri hazır (B, C, D, E, G).** Herkes kendi sayfasındaki komutları sırayla çalıştırır.
+  Zincirin tamamı temiz bir kopyada bu komutlarla denendi: 29 commit, testler geçti. Sonuç tabloları
+  eskisiyle aynı; M1, M2, M3 ve M4 214 test karesinde yeniden çalıştırıldı, skorlar birebir aynı.
+- `results/` altındaki `summary.json` dosyalarında `campus:test: empty` satırı duruyor. Ham çalıştırma
+  kaydı olduğu için değiştirilmedi.
+- Rapor commit'leri (F) henüz hazır değil.
 - **Gürsel'in B1-B8 paketleri hazır:** [paketler/gursel](paketler/gursel/README.md). Her adım temiz bir
   kopyada sırayla denendi, testler geçti. M1'in sonuçları 818 test karesinde eskisiyle birebir aynı.
 - Kampüs seti bu dosyalardan çıkarıldı; protokolde tek cümleyle belirtildi.

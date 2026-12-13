@@ -1,7 +1,7 @@
-# Gürsel: B1-B8
+# Gürsel: 12 commit
 
 Her klasör bir commit. Dosyalar hazır; sırayla kopyala, test et, commit'le, push et.
-Parça repodaki eski dosyaları kullanma, onlarda kampüs seti kodu duruyor.
+Dosyaları buradan al, eski parça repodan değil.
 
 ## Bir kez yapılacaklar
 
@@ -19,9 +19,15 @@ source .venv/bin/activate      # Windows: source .venv/Scripts/activate
 
 E-posta GitHub hesabında kayıtlı olmalı, yoksa commit senin profiline bağlanmaz.
 
-## Commit'ler
+Sonraki günlerde `CS423-DocLoc` klasörüne girip yalnızca son satırı (`source ...`) çalıştır.
 
-Hepsi `CS423-DocLoc` klasörünün içinde çalıştırılır. Commit mesajını olduğu gibi kullan, altına satır ekleme.
+## Kurallar
+
+- Komutları `CS423-DocLoc` klasörünün içinde, sırayla çalıştır.
+- `pytest` sonunda `failed` ya da `error` görürsen commit atma, gruba yaz. `2 skipped` normal.
+- Commit mesajını olduğu gibi kullan, altına satır ekleme.
+
+## Hemen başlayabilirsin
 
 ### B1
 
@@ -30,14 +36,12 @@ Kurulum dosyaları ve herkesin kullandığı ortak tipler (`Sample`, `Method`, k
 ```bash
 git pull --rebase
 cp -R ../CS423_Project_MainRepo/paketler/gursel/B1/. .
-pip install -e ".[dev]"
-pytest
+pip install -q -e ".[dev]"
+pytest -q
 git add -A
 git commit -m "Add package setup and shared types"
 git push
 ```
-
-Beklenen: 8 test geçer.
 
 ### B2
 
@@ -46,13 +50,12 @@ SmartDoc ve MIDV-500'ü indiren betik.
 ```bash
 git pull --rebase
 cp -R ../CS423_Project_MainRepo/paketler/gursel/B2/. .
-pytest
+pip install -q -e ".[dev]"
+pytest -q
 git add -A
 git commit -m "Add dataset download script"
 git push
 ```
-
-Beklenen: 8 test geçer.
 
 ### B3
 
@@ -61,13 +64,12 @@ Veriyi okuyan kod; eğitim/validation/test sayfaya göre ayrılıyor.
 ```bash
 git pull --rebase
 cp -R ../CS423_Project_MainRepo/paketler/gursel/B3/. .
-pytest
+pip install -q -e ".[dev]"
+pytest -q
 git add -A
 git commit -m "Add SmartDoc and MIDV-500 loaders with page-level split"
 git push
 ```
-
-Beklenen: 17 test geçer (veri inik değilse 2'si atlanır).
 
 ### B4
 
@@ -76,13 +78,12 @@ Hangi bölmede kaç kare olduğunu sayan betik ve sonucu.
 ```bash
 git pull --rebase
 cp -R ../CS423_Project_MainRepo/paketler/gursel/B4/. .
-pytest
+pip install -q -e ".[dev]"
+pytest -q
 git add -A
 git commit -m "Add dataset statistics"
 git push
 ```
-
-Beklenen: 17 test geçer (veri inik değilse 2'si atlanır).
 
 ### B5
 
@@ -91,13 +92,12 @@ Tahminin ne kadar doğru olduğunu ölçen iki metrik.
 ```bash
 git pull --rebase
 cp -R ../CS423_Project_MainRepo/paketler/gursel/B5/. .
-pytest
+pip install -q -e ".[dev]"
+pytest -q
 git add -A
 git commit -m "Add Jaccard index and corner error metrics"
 git push
 ```
-
-Beklenen: 33 test geçer (veri inik değilse 2'si atlanır).
 
 ### B6
 
@@ -106,28 +106,28 @@ Beklenen: 33 test geçer (veri inik değilse 2'si atlanır).
 ```bash
 git pull --rebase
 cp -R ../CS423_Project_MainRepo/paketler/gursel/B6/. .
-pytest
+pip install -q -e ".[dev]"
+pytest -q
 git add -A
 git commit -m "Add page rectification from four corners"
 git push
 ```
 
-Beklenen: 38 test geçer (veri inik değilse 2'si atlanır).
-
 ### B7
 
-Bir yöntemi test setinde çalıştırıp sonuçları yazan kod. **Diğerleri bunu bekliyor, push edince haber ver.**
+Bir yöntemi test setinde çalıştırıp sonuçları yazan kod.
 
 ```bash
 git pull --rebase
 cp -R ../CS423_Project_MainRepo/paketler/gursel/B7/. .
-pytest
+pip install -q -e ".[dev]"
+pytest -q
 git add -A
 git commit -m "Add evaluation runner"
 git push
 ```
 
-Beklenen: 44 test geçer (veri inik değilse 2'si atlanır).
+**Push edince gruba haber ver: Cihangir ve Barlas bunu bekliyor.**
 
 ### B8
 
@@ -136,10 +136,69 @@ Veri, metrik ve ölçüm kurallarının yazılı hali.
 ```bash
 git pull --rebase
 cp -R ../CS423_Project_MainRepo/paketler/gursel/B8/. .
-pytest
+pip install -q -e ".[dev]"
+pytest -q
 git add -A
 git commit -m "Document the evaluation protocol"
 git push
 ```
 
-Beklenen: 44 test geçer (veri inik değilse 2'si atlanır).
+## B8'den sonra devam et
+
+### C1
+
+M1: kenarları bul, en büyük kapalı şekli 4 köşeye indir.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/gursel/C1/. .
+pip install -q -e ".[dev]"
+pytest -q
+git add -A
+git commit -m "Add M1 contour baseline"
+git push
+```
+
+### C2
+
+M1'in iki eşiğinin validation'da seçilmesi ve grafiği.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/gursel/C2/. .
+pip install -q -e ".[dev]"
+pytest -q
+git add -A
+git commit -m "Tune M1 thresholds on validation"
+git push
+```
+
+### C3
+
+M1'in test sonuçları.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/gursel/C3/. .
+pip install -q -e ".[dev]"
+pytest -q
+git add -A
+git commit -m "Add M1 test results"
+git push
+```
+
+**Push edince Barlas'a haber ver.**
+
+### G1
+
+README'ye kendi bölümün.
+
+```bash
+git pull --rebase
+cat ../CS423_Project_MainRepo/paketler/gursel/G1/README_EK.md >> README.md
+pip install -q -e ".[dev]"
+pytest -q
+git add -A
+git commit -m "Document M1 and evaluation in README"
+git push
+```

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docloc"
+version = "0.1.0"
+description = "Classical and learned document localization for smartphone scanning"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "opencv-python-headless",
+    "shapely>=2.0",
+    "pandas",
+    "matplotlib",
+    "tqdm",
+    "torch>=2.2",
+    "torchvision",
+    "segmentation-models-pytorch>=0.3.4",
+    "timm>=0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["docloc_*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

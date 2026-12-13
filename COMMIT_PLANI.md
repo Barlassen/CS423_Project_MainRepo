@@ -100,7 +100,7 @@ slides/             sunum PDF'i
 
 ### Dalga B — Altyapı (Gürsel) · herkes bunu bekler
 
-Dosyalar ve komutlar MainRepo'da hazır: `paketler/gursel/README.md`.
+B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `paketler/<kişi>/README.md`.
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
@@ -115,46 +115,46 @@ Dosyalar ve komutlar MainRepo'da hazır: `paketler/gursel/README.md`.
 
 ### Dalga C — Yöntemler (B7'den sonra, üçü paralel)
 
-Ortak dosyalara (pyproject, requirements, README) ekleme yapan commit'ler sırayla: önce C4, sonra C7.
+Üç kişinin commit'leri birbirinden bağımsız; aynı dosyaya dokunmuyorlar.
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
 | C1 | Gürsel | Add M1 contour baseline | `docloc_core/methods/m1_contour.py`, `tests/test_m1.py` |
 | C2 | Gürsel | Tune M1 thresholds on validation | `scripts/tune_m1.py`, `scripts/plot_m1_grid.py`, `results/m1_tuning/` |
 | C3 🔒 | Gürsel | Add M1 test results | `results/m1/` |
-| C4 | Cihangir | Add M2 Hough quadrilateral search | `docloc_hough/`, `tests/test_m2.py`, `tests/test_imports.py`, pyproject'e paket |
-| C5 | Cihangir | Tune M2 parameters on validation | `scripts/tune_m2.py`, `results/m2_tuning/` |
+| C4 | Cihangir | Add M2 Hough quadrilateral search | `docloc_hough/`, `tests/test_m2.py` |
+| C5 | Cihangir | Tune M2 thresholds on validation | `scripts/tune_m2.py`, `results/m2_tuning/` |
 | C6 🔒 | Cihangir | Add M2 test results | `results/m2/` |
-| C7 | Barlas | Add dataset and shared utilities for learned models | `docloc_learned/__init__.py`, `dataset.py`, `common.py`, `registry.py`, `tests/conftest.py`, `tests/test_dataset.py`, `tests/test_common.py`, torch bağımlılıkları |
-| C8 | Barlas | Add M3 segmentation model with quadrilateral fitting | `docloc_learned/m3.py`, `tests/test_m3.py` |
-| C9 | Barlas | Add M4 corner heatmap model with soft-argmax | `docloc_learned/m4.py`, `tests/test_m4.py` |
-| C10 | Barlas | Add training script and Colab notebook | `docloc_learned/train.py`, `notebooks/train_colab.ipynb` |
-| C11 🔒 | Barlas | Add training logs for three seeds | `results/train_logs/`, `scripts/training_log.py`, `results/training_log.csv` |
+| C7 | Barlas | Add dataset and shared code for the learned models | `docloc_learned/__init__.py`, `dataset.py`, `common.py`, `registry.py`, `tests/conftest.py`, `tests/test_dataset.py`, `tests/test_common.py`, torch bağımlılıkları |
+| C8 | Barlas | Add M3 segmentation model | `docloc_learned/m3.py`, `tests/test_m3.py` |
+| C9 | Barlas | Add M4 corner heatmap model | `docloc_learned/m4.py`, `tests/test_m4.py` |
+| C10 | Barlas | Add training script and Colab notebook | `docloc_learned/train.py`, `tests/test_train.py`, `notebooks/train_colab.ipynb` |
+| C11 🔒 | Barlas | Add training logs | `results/train_logs/`, `scripts/training_log.py`, `results/training_log.csv` |
 
 ### Dalga D — Tam değerlendirme (Barlas · C3, C6, C11'den sonra)
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| D1 | Barlas | Add full evaluation over all methods and test sets | `scripts/full_eval.py`, `tests/test_tools.py` |
-| D2 🔒 | Barlas | Add final test results and summary table | `results/final/`, `results/summary_*`, `results/summary_runs.json` |
-| D3 | Barlas | Add CPU timing measurement | `scripts/cpu_timing.py`, `results/cpu_timing*` |
-| D4 | Barlas | Add phone-photo-to-scan demo | `scripts/demo.py`, `results/demo/` |
+| D1 | Barlas | Add full evaluation script | `scripts/full_eval.py`, `tests/test_tools.py` |
+| D2 🔒 | Barlas | Add final test results and summary tables | `results/final/`, `results/summary_*`, `results/summary_runs.json` |
+| D3 | Barlas | Add CPU timing | `scripts/cpu_timing.py`, `results/cpu_timing*`, `tests/test_tools.py` |
+| D4 | Barlas | Add scan demo | `scripts/demo.py`, `results/demo/`, `tests/test_tools.py` |
 
 ### Dalga E — Analiz (Cihangir · D2'den sonra)
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| E1 | Cihangir | Add threshold sensitivity analysis for M1 and M2 | `docloc_analysis/__init__.py`, `sensitivity.py`, `scripts/sensitivity.py`, `tests/test_sensitivity.py`, `results/sensitivity/` |
-| E2 | Cihangir | Add error breakdown by background and condition | `docloc_analysis/tables.py`, `scripts/error_analysis.py`, `tests/test_analysis.py`, `results/error_analysis/` tabloları |
-| E3 | Cihangir | Add failure gallery | `docloc_analysis/gallery.py`, galeri görselleri |
+| E1 | Cihangir | Add threshold sensitivity analysis | `docloc_analysis/__init__.py`, `sensitivity.py`, `scripts/sensitivity.py`, `tests/test_sensitivity.py`, `results/sensitivity/` |
+| E2 | Cihangir | Add result tables by background and condition | `docloc_analysis/tables.py`, `tests/test_analysis.py` |
+| E3 | Cihangir | Add error analysis and failure galleries | `docloc_analysis/gallery.py`, `scripts/error_analysis.py`, `tests/test_analysis.py`, `results/error_analysis/` |
 
 ### Dalga G — README (her dalganın sonunda, kendi bölümü)
 
 | # | Kim | Commit |
 |---|---|---|
-| G1 | Gürsel | Document data preparation, evaluation and M1 in README |
+| G1 | Gürsel | Document M1 and evaluation in README |
 | G2 | Cihangir | Document M2 and error analysis in README |
-| G3 | Barlas | Document training, evaluation, timing and demo in README |
+| G3 | Barlas | Document M3, M4 and full evaluation in README |
 
 ---
 

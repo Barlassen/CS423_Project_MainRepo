@@ -20,7 +20,7 @@ dependencies = [
 dev = ["pytest"]
 
 [tool.setuptools.packages.find]
-include = ["docloc_core*"]
+include = ["docloc_*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

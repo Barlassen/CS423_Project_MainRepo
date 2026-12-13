@@ -1,0 +1,11 @@
+numpy
+opencv-python-headless
+shapely>=2.0
+pandas
+matplotlib
+tqdm
+torch>=2.2
+torchvision
+segmentation-models-pytorch>=0.3.4
+timm>=0.9
+pytest
