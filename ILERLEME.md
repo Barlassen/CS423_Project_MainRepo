@@ -8,17 +8,21 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | Dalga | Sahibi | Durum |
 |---|---|---|
 | A — İskelet | Barlas | ✅ A1, A2 |
-| B — Altyapı | Gürsel | ✅ B1-B7 · B8 kaldı: [sayfası](paketler/gursel/README.md) |
-| C — Yöntemler | Üçümüz | ✅ Cihangir C4-C6, Barlas C7-C11 · **Sırada:** [Gürsel C1-C3](paketler/gursel/README.md) |
-| D — Tam değerlendirme | Barlas | Dosyalar hazır, C3 bekleniyor |
-| E — Analiz | Cihangir | Dosyalar hazır, D2 bekleniyor |
+| B — Altyapı | Gürsel | ✅ B1-B8 |
+| C — Yöntemler | Üçümüz | ✅ C1-C11 |
+| D — Tam değerlendirme | Barlas | ✅ D1-D4 |
+| E — Analiz | Cihangir | **Sırada:** [Cihangir E1-E3](paketler/cihangir/README.md) |
 | F — Rapor | Sırayla | — |
 | Sunum | Hepimiz | — |
 
 ## 15 Aralık
 
 - Gürsel B1-B7'yi, Cihangir C4-C6'yı attı. Güncel repoda testler geçiyor (59 test).
-- Barlas C7-C11'i attı (M3, M4, eğitim kodu ve kayıtları), 79 test geçiyor. **Şimdi Gürsel bekleniyor: B8 ve C1-C3.**
+- Barlas C7-C11'i attı (M3, M4, eğitim kodu ve kayıtları), 79 test geçiyor.
+- Gürsel B8 ve C1-C3'ü attı.
+- Barlas D1-D4'ü attı (tam değerlendirme, sonuç tabloları, CPU süresi, demo), 101 test geçiyor.
+  **Şimdi Cihangir'de: E1-E3.** README bölümleri (G1-G3) de atılabilir.
+- Düzeltilecek: `docs/protocol.md` içinde eski repolara ve `surface` sütununa atıf kaldı; M1 grafiği repoda yok.
 - Gürsel'in G1 bölümüne README'de eksik kalan kurulum ve veri hazırlama adımları eklendi.
 - Kalan kod commit'lerinin hepsi güncel repo üzerinde denendi, testler geçti.
 

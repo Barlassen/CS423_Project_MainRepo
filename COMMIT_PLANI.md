@@ -111,7 +111,7 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 | B5 ✅ | Gürsel | Add Jaccard index and corner error metrics | `docloc_core/metrics.py`, `tests/test_metrics.py` |
 | B6 ✅ | Gürsel | Add page rectification from four corners | `docloc_core/rectify.py`, `tests/test_rectify.py` |
 | B7 🔒 ✅ | Gürsel | Add evaluation runner | `docloc_core/evaluate.py`, `docloc_core/methods/__init__.py`, `tests/test_evaluate.py` |
-| B8 | Gürsel | Document the evaluation protocol | `docs/protocol.md` |
+| B8 ✅ | Gürsel | Document the evaluation protocol | `docs/protocol.md` |
 
 ### Dalga C — Yöntemler (B7'den sonra, üçü paralel)
 
@@ -119,9 +119,9 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| C1 | Gürsel | Add M1 contour baseline | `docloc_core/methods/m1_contour.py`, `tests/test_m1.py` |
-| C2 | Gürsel | Tune M1 thresholds on validation | `scripts/tune_m1.py`, `scripts/plot_m1_grid.py`, `results/m1_tuning/` |
-| C3 🔒 | Gürsel | Add M1 test results | `results/m1/` |
+| C1 ✅ | Gürsel | Add M1 contour baseline | `docloc_core/methods/m1_contour.py`, `tests/test_m1.py` |
+| C2 ✅ | Gürsel | Tune M1 thresholds on validation | `scripts/tune_m1.py`, `scripts/plot_m1_grid.py`, `results/m1_tuning/` |
+| C3 🔒 ✅ | Gürsel | Add M1 test results | `results/m1/` |
 | C4 ✅ | Cihangir | Add M2 Hough quadrilateral search | `docloc_hough/`, `tests/test_m2.py` |
 | C5 ✅ | Cihangir | Tune M2 thresholds on validation | `scripts/tune_m2.py`, `results/m2_tuning/` |
 | C6 🔒 ✅ | Cihangir | Add M2 test results | `results/m2/` |
@@ -135,10 +135,10 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| D1 | Barlas | Add full evaluation script | `scripts/full_eval.py`, `tests/test_tools.py` |
-| D2 🔒 | Barlas | Add final test results and summary tables | `results/final/`, `results/summary_*`, `results/summary_runs.json` |
-| D3 | Barlas | Add CPU timing | `scripts/cpu_timing.py`, `results/cpu_timing*`, `tests/test_tools.py` |
-| D4 | Barlas | Add scan demo | `scripts/demo.py`, `results/demo/`, `tests/test_tools.py` |
+| D1 ✅ | Barlas | Add full evaluation script | `scripts/full_eval.py`, `tests/test_tools.py` |
+| D2 🔒 ✅ | Barlas | Add final test results and summary tables | `results/final/`, `results/summary_*`, `results/summary_runs.json` |
+| D3 ✅ | Barlas | Add CPU timing | `scripts/cpu_timing.py`, `results/cpu_timing*`, `tests/test_tools.py` |
+| D4 ✅ | Barlas | Add scan demo | `scripts/demo.py`, `results/demo/`, `tests/test_tools.py` |
 
 ### Dalga E — Analiz (Cihangir · D2'den sonra)
 
