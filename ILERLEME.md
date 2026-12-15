@@ -11,9 +11,16 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | B — Altyapı | Gürsel | ✅ B1-B8 |
 | C — Yöntemler | Üçümüz | ✅ C1-C11 |
 | D — Tam değerlendirme | Barlas | ✅ D1-D4 |
-| E — Analiz | Cihangir | **Sırada:** [Cihangir E1-E3](paketler/cihangir/README.md) |
+| E — Analiz | Cihangir | ✅ E1-E3 |
+| G — README | Herkes | ✅ Cihangir G2 · kalan: Gürsel G1, Barlas G3 |
 | F — Rapor | Sırayla | — |
 | Sunum | Hepimiz | — |
+
+## 16 Aralık
+
+- Cihangir E1-E3 ve G2'yi attı, kod commit'leri bitti. 125 test geçiyor.
+- Windows'ta kalan `test_make_run` testi düzeltildi (Barlas). Sorun kodda değil, testteki dosya yolu biçimindeydi.
+- Kalan: Gürsel G1 (protokol düzeltmesiyle birlikte, dosyaları hazırlanacak), Barlas G3, rapor, sunum.
 
 ## 15 Aralık
 

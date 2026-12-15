@@ -144,16 +144,16 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| E1 | Cihangir | Add threshold sensitivity analysis | `docloc_analysis/__init__.py`, `sensitivity.py`, `scripts/sensitivity.py`, `tests/test_sensitivity.py`, `results/sensitivity/` |
-| E2 | Cihangir | Add result tables by background and condition | `docloc_analysis/tables.py`, `tests/test_analysis.py` |
-| E3 | Cihangir | Add error analysis and failure galleries | `docloc_analysis/gallery.py`, `scripts/error_analysis.py`, `tests/test_analysis.py`, `results/error_analysis/` |
+| E1 ✅ | Cihangir | Add threshold sensitivity analysis | `docloc_analysis/__init__.py`, `sensitivity.py`, `scripts/sensitivity.py`, `tests/test_sensitivity.py`, `results/sensitivity/` |
+| E2 ✅ | Cihangir | Add result tables by background and condition | `docloc_analysis/tables.py`, `tests/test_analysis.py` |
+| E3 ✅ | Cihangir | Add error analysis and failure galleries | `docloc_analysis/gallery.py`, `scripts/error_analysis.py`, `tests/test_analysis.py`, `results/error_analysis/` |
 
 ### Dalga G — README (her dalganın sonunda, kendi bölümü)
 
 | # | Kim | Commit |
 |---|---|---|
 | G1 | Gürsel | Document M1 and evaluation in README |
-| G2 | Cihangir | Document M2 and error analysis in README |
+| G2 ✅ | Cihangir | Document M2 and error analysis in README |
 | G3 | Barlas | Document M3, M4 and full evaluation in README |
 
 ---
