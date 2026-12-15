@@ -13,13 +13,17 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | D — Tam değerlendirme | Barlas | ✅ D1-D4 |
 | E — Analiz | Cihangir | ✅ E1-E3 |
 | G — README | Herkes | ✅ Cihangir G2 · kalan: Gürsel G1, Barlas G3 |
-| F — Rapor | Sırayla | — |
+| F — Rapor | Sırayla | Metin kampüs setsiz hazır (9 sayfa) · commit dosyaları hazırlanacak |
 | Sunum | Hepimiz | — |
 
 ## 16 Aralık
 
 - Cihangir E1-E3 ve G2'yi attı, kod commit'leri bitti. 125 test geçiyor.
 - Windows'ta kalan `test_make_run` testi düzeltildi (Barlas). Sorun kodda değil, testteki dosya yolu biçimindeydi.
+- **Kampüs seti rapordan çıkarıldı.** Sekiz bölüm düzenlendi; planlanıp zamanında toplanamadığı yalnızca
+  Limitations kısmında yazıyor. Sonuçların hiçbiri değişmedi. PDF 9 sayfa (sınır 6-10).
+- Raporda boş kalanlar: Gürsel ve Cihangir'in soyadları, katkı beyanı, AI beyanı.
+- Bölümler artık `report/` altında düzenleniyor. `sync_sections.sh` çalıştırılmasın, eski metni geri getirir.
 - Kalan: Gürsel G1 (protokol düzeltmesiyle birlikte, dosyaları hazırlanacak), Barlas G3, rapor, sunum.
 
 ## 15 Aralık

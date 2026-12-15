@@ -25,8 +25,8 @@ to the corners of the rectangle $R=[0,w]\times[0,h]$,
 \JIdoc(P,G) = \frac{|H(P)\cap R|}{|H(P)\cup R|},
 \end{equation}
 where $|\cdot|$ is the polygon area. This weights all parts of the page
-equally, regardless of their distance from the camera. On MIDV-500 and on
-the campus set we use the overlap in image coordinates,
+equally, regardless of their distance from the camera. On MIDV-500
+we use the overlap in image coordinates,
 \begin{equation}
 \JIimg(P,G) = \frac{|P\cap G|}{|P\cup G|}.
 \end{equation}
@@ -47,8 +47,8 @@ of $G$,
 \left\| p_{(i+k)\bmod 4} - g_i \right\|_2 .
 \end{equation}
 The minimum over the four cyclic shifts makes the error independent of the
-starting corner. It is computed in image coordinates on every
-test set and averaged over detected frames, with missing detections counted
+starting corner. It is computed in image coordinates on both
+test sets and averaged over detected frames, with missing detections counted
 separately.
 
 \subsection{Speed and size}
@@ -65,7 +65,7 @@ parameters and the size of the stored weights.
 
 \subsection{Failure analysis}
 
-Every metric is also broken down by SmartDoc background, document type,
-MIDV-500 capture condition and campus surface. A frame counts as a failure if
+Every metric is also broken down by SmartDoc background, document type and
+MIDV-500 capture condition. A frame counts as a failure if
 $\JI<0.9$ or no detection is returned. We group each method's failures into
 recurring modes by inspection and show examples.

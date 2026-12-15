@@ -1,8 +1,8 @@
 \section{Data}
 \label{sec:data}
 
-SmartDoc is the only dataset used for training and tuning; MIDV-500 and the
-campus set are used only for testing (Table~\ref{tab:data}).
+SmartDoc is the only dataset used for training and tuning; MIDV-500 is used
+only for testing (Table~\ref{tab:data}).
 
 \begin{table}[t]
 \centering
@@ -19,7 +19,6 @@ Set & Split & Pages/types & Clips & Frames \\
   & val (004)        & 6  & 30 & 4{,}908 \\
   & test (005)       & 6  & 30 & 5{,}055 \\
 MIDV-500 subset & test & 10 types & 100 & 3{,}000 \\
-Campus          & test & \TBD{n} & -- & \TBD{n} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -39,7 +38,7 @@ We split by page, not by frame: pages 001 to 003 of every type form the
 training set, page 004 the validation set and page 005 the test set, each on
 all five backgrounds. Backgrounds and document types are shared across
 splits, so SmartDoc measures generalization to new pages but not to new
-scenes; the other two test sets cover that. Consecutive frames are nearly
+scenes; MIDV-500 covers that. Consecutive frames are nearly
 identical, so we train on every fifth frame of each training clip
 (3{,}018 frames) and test on every frame.
 
@@ -56,13 +55,6 @@ clip has 30 annotated frames, giving 300 frames per clip code, 600 per
 condition and 3{,}000 in total. The original TIFF frames are converted to JPEG
 with quality 95, and all methods see the converted images. In the PS/PA clips
 corners can lie outside the image (Section~\ref{sec:protocol}).
-
-\subsection{Campus set}
-
-For scenes that no method was developed on, we take about
-150 phone photos of printed pages on different surfaces around our campus and
-label the four page corners and the surface type of each by hand.
-\TBD{final number of photos, phones, surface types and labeling procedure}.
 
 \subsection{Corner convention}
 
