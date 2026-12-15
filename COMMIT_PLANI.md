@@ -125,11 +125,11 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 | C4 ✅ | Cihangir | Add M2 Hough quadrilateral search | `docloc_hough/`, `tests/test_m2.py` |
 | C5 ✅ | Cihangir | Tune M2 thresholds on validation | `scripts/tune_m2.py`, `results/m2_tuning/` |
 | C6 🔒 ✅ | Cihangir | Add M2 test results | `results/m2/` |
-| C7 | Barlas | Add dataset and shared code for the learned models | `docloc_learned/__init__.py`, `dataset.py`, `common.py`, `registry.py`, `tests/conftest.py`, `tests/test_dataset.py`, `tests/test_common.py`, torch bağımlılıkları |
-| C8 | Barlas | Add M3 segmentation model | `docloc_learned/m3.py`, `tests/test_m3.py` |
-| C9 | Barlas | Add M4 corner heatmap model | `docloc_learned/m4.py`, `tests/test_m4.py` |
-| C10 | Barlas | Add training script and Colab notebook | `docloc_learned/train.py`, `tests/test_train.py`, `notebooks/train_colab.ipynb` |
-| C11 🔒 | Barlas | Add training logs | `results/train_logs/`, `scripts/training_log.py`, `results/training_log.csv` |
+| C7 ✅ | Barlas | Add dataset and shared code for the learned models | `docloc_learned/__init__.py`, `dataset.py`, `common.py`, `registry.py`, `tests/conftest.py`, `tests/test_dataset.py`, `tests/test_common.py`, torch bağımlılıkları |
+| C8 ✅ | Barlas | Add M3 segmentation model | `docloc_learned/m3.py`, `tests/test_m3.py` |
+| C9 ✅ | Barlas | Add M4 corner heatmap model | `docloc_learned/m4.py`, `tests/test_m4.py` |
+| C10 ✅ | Barlas | Add training script and Colab notebook | `docloc_learned/train.py`, `tests/test_train.py`, `notebooks/train_colab.ipynb` |
+| C11 🔒 ✅ | Barlas | Add training logs | `results/train_logs/`, `scripts/training_log.py`, `results/training_log.csv` |
 
 ### Dalga D — Tam değerlendirme (Barlas · C3, C6, C11'den sonra)
 
