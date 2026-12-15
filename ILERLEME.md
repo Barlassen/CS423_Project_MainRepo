@@ -12,7 +12,7 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | C — Yöntemler | Üçümüz | ✅ C1-C11 |
 | D — Tam değerlendirme | Barlas | ✅ D1-D4 |
 | E — Analiz | Cihangir | ✅ E1-E3 |
-| G — README | Herkes | ✅ Cihangir G2 · kalan: Gürsel G1, Barlas G3 |
+| G — README | Herkes | ✅ Cihangir G2, Barlas G3 · kalan: Gürsel G1 |
 | F — Rapor | Sırayla | Metin kampüs setsiz hazır (9 sayfa) · commit dosyaları hazırlanacak |
 | Sunum | Hepimiz | — |
 
@@ -24,7 +24,8 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
   Limitations kısmında yazıyor. Sonuçların hiçbiri değişmedi. PDF 9 sayfa (sınır 6-10).
 - Raporda boş kalanlar: Gürsel ve Cihangir'in soyadları, katkı beyanı, AI beyanı.
 - Bölümler artık `report/` altında düzenleniyor. `sync_sections.sh` çalıştırılmasın, eski metni geri getirir.
-- Kalan: Gürsel G1 (protokol düzeltmesiyle birlikte, dosyaları hazırlanacak), Barlas G3, rapor, sunum.
+- Barlas G3'ü attı (README'de M3, M4 ve tam değerlendirme).
+- Kalan: Gürsel G1 (protokol düzeltmesiyle birlikte, dosyaları hazırlanacak), rapor, sunum.
 
 ## 15 Aralık
 

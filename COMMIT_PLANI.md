@@ -154,7 +154,7 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 |---|---|---|
 | G1 | Gürsel | Document M1 and evaluation in README |
 | G2 ✅ | Cihangir | Document M2 and error analysis in README |
-| G3 | Barlas | Document M3, M4 and full evaluation in README |
+| G3 ✅ | Barlas | Document M3, M4 and full evaluation in README |
 
 ---
 
