@@ -162,7 +162,7 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| F1 | Barlas | Add IEEE report skeleton | `report/main.tex`, `report/README.md`, boş `abstract.tex`, `acknowledgement.tex` |
+| F1 ✅ | Barlas | Add IEEE report skeleton | `report/main.tex`, `report/README.md`, boş `abstract.tex`, `acknowledgement.tex` |
 | F2 | Gürsel | Add preamble, bibliography, introduction and related work | `report/preamble.tex`, `references.bib`, `sections/introduction.tex`, `sections/related_work.tex` |
 | F3 | Gürsel | Add data, protocol and M1 sections | `sections/data.tex`, `protocol.tex`, `method_m1.tex`, `figures/m1_grid.png` |
 | F4 | Cihangir | Add M2 section | `sections/method_m2.tex`, `figures/m2_sensitivity.png` |
