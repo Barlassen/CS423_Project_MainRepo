@@ -1,9 +1,12 @@
 numpy
 opencv-python-headless
 shapely>=2.0
+scipy
 pandas
 matplotlib
 tqdm
+tifffile
+pillow
 torch>=2.2
 torchvision
 segmentation-models-pytorch>=0.3.4

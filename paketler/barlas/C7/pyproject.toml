@@ -5,15 +5,18 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "docloc"
 version = "0.1.0"
-description = "Classical and learned document localization for smartphone scanning"
+description = "Classical vs. learned document localization for smartphone scanning (CS 423)"
 requires-python = ">=3.10"
 dependencies = [
     "numpy",
     "opencv-python-headless",
     "shapely>=2.0",
+    "scipy",
     "pandas",
     "matplotlib",
     "tqdm",
+    "tifffile",
+    "pillow",
     "torch>=2.2",
     "torchvision",
     "segmentation-models-pytorch>=0.3.4",

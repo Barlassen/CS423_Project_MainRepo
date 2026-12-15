@@ -104,13 +104,13 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
-| B1 | Gürsel | Add package setup and shared types | `pyproject.toml`, `requirements.txt`, `docloc_core/__init__.py`, `docloc_core/api.py`, `tests/test_api.py`, README "Installation" |
-| B2 | Gürsel | Add dataset download script | `scripts/download_data.sh`, README "Data" bölümü |
-| B3 | Gürsel | Add SmartDoc and MIDV-500 loaders with page-level split | `docloc_core/data.py`, `scripts/prepare_smartdoc.py`, `scripts/prepare_midv500.py`, `tests/test_data.py`, README hazırlık adımı |
-| B4 | Gürsel | Add dataset statistics | `scripts/dataset_stats.py`, `results/data_counts.json` |
-| B5 | Gürsel | Add Jaccard index and corner error metrics | `docloc_core/metrics.py`, `tests/test_metrics.py` |
-| B6 | Gürsel | Add page rectification from four corners | `docloc_core/rectify.py`, `tests/test_rectify.py` |
-| B7 🔒 | Gürsel | Add evaluation runner | `docloc_core/evaluate.py`, `docloc_core/methods/__init__.py`, `tests/test_evaluate.py` |
+| B1 ✅ | Gürsel | Add package setup and shared types | `pyproject.toml`, `requirements.txt`, `docloc_core/__init__.py`, `docloc_core/api.py`, `tests/test_api.py`, README "Installation" |
+| B2 ✅ | Gürsel | Add dataset download script | `scripts/download_data.sh`, README "Data" bölümü |
+| B3 ✅ | Gürsel | Add SmartDoc and MIDV-500 loaders with page-level split | `docloc_core/data.py`, `scripts/prepare_smartdoc.py`, `scripts/prepare_midv500.py`, `tests/test_data.py`, README hazırlık adımı |
+| B4 ✅ | Gürsel | Add dataset statistics | `scripts/dataset_stats.py`, `results/data_counts.json` |
+| B5 ✅ | Gürsel | Add Jaccard index and corner error metrics | `docloc_core/metrics.py`, `tests/test_metrics.py` |
+| B6 ✅ | Gürsel | Add page rectification from four corners | `docloc_core/rectify.py`, `tests/test_rectify.py` |
+| B7 🔒 ✅ | Gürsel | Add evaluation runner | `docloc_core/evaluate.py`, `docloc_core/methods/__init__.py`, `tests/test_evaluate.py` |
 | B8 | Gürsel | Document the evaluation protocol | `docs/protocol.md` |
 
 ### Dalga C — Yöntemler (B7'den sonra, üçü paralel)
@@ -122,9 +122,9 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 | C1 | Gürsel | Add M1 contour baseline | `docloc_core/methods/m1_contour.py`, `tests/test_m1.py` |
 | C2 | Gürsel | Tune M1 thresholds on validation | `scripts/tune_m1.py`, `scripts/plot_m1_grid.py`, `results/m1_tuning/` |
 | C3 🔒 | Gürsel | Add M1 test results | `results/m1/` |
-| C4 | Cihangir | Add M2 Hough quadrilateral search | `docloc_hough/`, `tests/test_m2.py` |
-| C5 | Cihangir | Tune M2 thresholds on validation | `scripts/tune_m2.py`, `results/m2_tuning/` |
-| C6 🔒 | Cihangir | Add M2 test results | `results/m2/` |
+| C4 ✅ | Cihangir | Add M2 Hough quadrilateral search | `docloc_hough/`, `tests/test_m2.py` |
+| C5 ✅ | Cihangir | Tune M2 thresholds on validation | `scripts/tune_m2.py`, `results/m2_tuning/` |
+| C6 🔒 ✅ | Cihangir | Add M2 test results | `results/m2/` |
 | C7 | Barlas | Add dataset and shared code for the learned models | `docloc_learned/__init__.py`, `dataset.py`, `common.py`, `registry.py`, `tests/conftest.py`, `tests/test_dataset.py`, `tests/test_common.py`, torch bağımlılıkları |
 | C8 | Barlas | Add M3 segmentation model | `docloc_learned/m3.py`, `tests/test_m3.py` |
 | C9 | Barlas | Add M4 corner heatmap model | `docloc_learned/m4.py`, `tests/test_m4.py` |

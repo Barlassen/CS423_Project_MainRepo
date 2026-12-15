@@ -8,12 +8,19 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | Dalga | Sahibi | Durum |
 |---|---|---|
 | A — İskelet | Barlas | ✅ A1, A2 |
-| B — Altyapı | Gürsel | **Sırada.** Dosyalar hazır: [paketler/gursel](paketler/gursel/README.md) |
-| C — Yöntemler | Üçümüz | Dosyalar hazır, B7 bekleniyor: [Gürsel](paketler/gursel/README.md) · [Cihangir](paketler/cihangir/README.md) · [Barlas](paketler/barlas/README.md) |
-| D — Tam değerlendirme | Barlas | Dosyalar hazır, C3 ve C6 bekleniyor |
+| B — Altyapı | Gürsel | ✅ B1-B7 · B8 kaldı: [sayfası](paketler/gursel/README.md) |
+| C — Yöntemler | Üçümüz | ✅ Cihangir C4-C6 · **Sırada:** [Barlas C7-C11](paketler/barlas/README.md), [Gürsel C1-C3](paketler/gursel/README.md) |
+| D — Tam değerlendirme | Barlas | Dosyalar hazır, C3 bekleniyor |
 | E — Analiz | Cihangir | Dosyalar hazır, D2 bekleniyor |
 | F — Rapor | Sırayla | — |
 | Sunum | Hepimiz | — |
+
+## 15 Aralık
+
+- Gürsel B1-B7'yi, Cihangir C4-C6'yı attı. Güncel repoda testler geçiyor (59 test).
+- Barlas'ın C7 dosyaları güncel `pyproject.toml`'a göre düzeltildi. **Barlas başlamadan önce MainRepo'da `git pull` yapmalı.**
+- Gürsel'in G1 bölümüne README'de eksik kalan kurulum ve veri hazırlama adımları eklendi.
+- Kalan kod commit'lerinin hepsi güncel repo üzerinde denendi, testler geçti.
 
 ## 13 Aralık
 

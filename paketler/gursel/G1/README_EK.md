@@ -1,4 +1,25 @@
 
+### Preparing the data
+
+```bash
+python scripts/prepare_smartdoc.py
+python scripts/prepare_midv500.py    # converts frames to JPEG and deletes the zips
+```
+
+SmartDoc is split by page: 001-003 train, 004 validation, 005 test. MIDV-500 is
+used only for testing.
+
+## Installation
+
+Python 3.10 or newer.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+pytest
+```
+
 ## M1 and evaluation
 
 Evaluate any method on the test sets:
