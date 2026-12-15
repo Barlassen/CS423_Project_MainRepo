@@ -1,0 +1,47 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We compared two classical and two learned document localization methods
+under one protocol on held-out SmartDoc documents and on ten MIDV-500
+document types covering all capture conditions.
+
+\paragraph{Main findings}
+On SmartDoc the learned methods are clearly ahead, and the best one exceeds
+$\JIdoc=0.95$; the largest gap is on the low-contrast backgrounds. Outside
+SmartDoc the ranking reverses: \Mtwo loses little on MIDV-500 and is the
+best method in nine of the ten conditions, while the learned methods lose
+more than \Mone. The classical methods break where their assumptions about
+the image break: when the page border has little contrast against the
+background, when the largest closed contour is not the page (\Mone in
+clutter), and when the page is partly outside the image or held in a hand
+(\Mtwo). Line search is robust to clutter, which the contour baseline is
+not. The learned methods do not break on low contrast or clutter inside
+their training domain, but on MIDV-500 they fail even with the whole page
+in view and on high-contrast scenes, and their predictions shrink to a part
+of the card. Their failures are therefore caused by the change of domain
+rather than by the conditions that hurt the classical methods. On MIDV-500
+the second cheapest method, \Mtwo, is also the most accurate. Motion blur,
+the fifth category we defined, did not turn out to be a failure mode on our
+data.
+
+\paragraph{Limitations}
+We planned a third test set of our own campus photos but did not collect it
+in time, so we have no results by surface type and no test on new scenes
+other than MIDV-500. The SmartDoc test split shares its five
+backgrounds with the training split. We use ten of the fifty MIDV-500
+document types, all identity documents. The classical thresholds were tuned
+on SmartDoc only, and the learned models were trained for short schedules
+on a laptop. The failure categories overlap, and the image measurements
+behind two of them are only proxies. Frames with the page completely out of
+view score 0 for every method, so the protocol cannot reward a method that
+correctly reports no document. All times come from a single machine.
+
+\paragraph{Future work}
+The learned models need training data closer to real phone captures:
+other document types, portrait frames or aspect-preserving resizing, hands
+and cluttered scenes. Since the two families fail in different places, a
+hybrid that restricts the line search of \Mtwo with a learned mask, or
+verifies a learned prediction with the edge support of \Mtwo, could combine
+their strengths. A heatmap on a padded canvas would let a learned method
+place corners outside the image, and a confidence score would let a method
+report that no document is present.

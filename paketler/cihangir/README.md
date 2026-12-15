@@ -1,4 +1,4 @@
-# Cihangir: 7 commit
+# Cihangir: 10 commit
 
 Her klasör bir commit. Dosyalar hazır; sırayla kopyala, test et, commit'le, push et.
 Dosyaları buradan al, eski parça repodan değil.
@@ -130,3 +130,61 @@ git add -A
 git commit -m "Document M2 and error analysis in README"
 git push
 ```
+
+## Rapor: Gürsel F3'ü push edince
+
+Önce `CS423_Project_MainRepo` klasöründe `git pull` yap, dosyalar yeni eklendi.
+Sıra önemli: F1 → F2 → F3 → F4 → F5 → F6 → F7 → F8 → F9. Sıran gelmeden atma.
+Bu commit'lerde kod değişmiyor, `pytest` gerekmiyor.
+
+### F4
+
+M2 bölümü ve duyarlılık grafiği.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/cihangir/F4/. .
+git add -A
+git commit -m "Add M2 section"
+git push
+```
+
+**Push edince Barlas'a haber ver.**
+
+Barlas F5'i push edince:
+
+### F6
+
+Hata analizi, sonuç bölümü ve tabloları.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/cihangir/F6/. .
+git add -A
+git commit -m "Add error analysis and conclusion"
+git push
+```
+
+**Push edince Barlas'a haber ver.**
+
+### F8
+
+Gürsel kendi F8'ini push edince. `report/acknowledgement.tex` dosyasını aç, **kendi adının geçtiği iki `\TBD{...}` satırını** silip yerine kendi cümlelerini yaz. Başkasının satırına dokunma.
+
+- **Katkı:** görev dağılımına göre örnek, gerçekte yaptığına göre düzelt:
+  `Cihangir Akg\"un: the M2 method, threshold sensitivity and the error analysis; M2, error analysis and conclusion sections.`
+- **AI kullanımı:** hangi aracı gerçekte ne için kullandıysan onu yaz. Biçim: `Cihangir used <araç> for <ne için>.`
+
+```bash
+git pull --rebase
+```
+
+Dosyayı düzenleyip kaydet, sonra:
+
+```bash
+git add -A
+git commit -m "Add contribution and AI statement for Cihangir"
+git push
+```
+
+**Push edince Barlas'a haber ver.**

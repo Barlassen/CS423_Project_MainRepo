@@ -1,6 +1,6 @@
 # Report
 
-`main.tex` (IEEEtran, conference) puts together the sections first written in the three
+`main.tex` (IEEEtran, journal) puts together the sections first written in the three
 package repositories. To build the PDF:
 
 ```sh

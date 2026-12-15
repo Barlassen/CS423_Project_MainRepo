@@ -24,7 +24,7 @@ to the corners of the rectangle $R=[0,w]\times[0,h]$,
 \begin{equation}
 \JIdoc(P,G) = \frac{|H(P)\cap R|}{|H(P)\cup R|},
 \end{equation}
-where $|\cdot|$ is the polygon area. This weights all parts of the page
+where $|\cdot|$ is the polygon area, computed with Shapely \cite{shapely}. This weights all parts of the page
 equally, regardless of their distance from the camera. On MIDV-500
 we use the overlap in image coordinates,
 \begin{equation}

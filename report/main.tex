@@ -1,4 +1,15 @@
-\documentclass[conference]{IEEEtran}
+% pdfLaTeX uses Times by default; under XeTeX (tectonic) take it from the system.
+\ifdefined\XeTeXversion
+  \DeclareFontFamily{TU}{ptm}{}
+  \DeclareFontShape{TU}{ptm}{m}{n}{<-> "TimesNewRomanPSMT:mapping=tex-text"}{}
+  \DeclareFontShape{TU}{ptm}{m}{it}{<-> "TimesNewRomanPS-ItalicMT:mapping=tex-text"}{}
+  \DeclareFontShape{TU}{ptm}{bx}{n}{<-> "TimesNewRomanPS-BoldMT:mapping=tex-text"}{}
+  \DeclareFontShape{TU}{ptm}{bx}{it}{<-> "TimesNewRomanPS-BoldItalicMT:mapping=tex-text"}{}
+  \DeclareFontShape{TU}{ptm}{m}{sc}{<->ssub * ptm/m/n}{}
+  \DeclareFontShape{TU}{ptm}{b}{n}{<->ssub * ptm/bx/n}{}
+  \DeclareFontShape{TU}{ptm}{b}{it}{<->ssub * ptm/bx/it}{}
+\fi
+\documentclass[journal]{IEEEtran}
 \input{preamble}
 \graphicspath{{figures/}}
 
@@ -7,9 +18,9 @@
 \title{Where Does Geometry Break? Classical vs.\ Learned Document Localization
 for Smartphone Scanning}
 
-\author{\IEEEauthorblockN{Barlas \c{S}en, Cihangir \TBD{surname}, G\"ursel \TBD{surname}}
-\IEEEauthorblockA{CS 423 Computer Vision, \"Ozye\u{g}in University\\
-Istanbul, Turkey}}
+\author{Barlas~\c{S}en, Cihangir~Akg\"un, and G\"ursel~Cesur%
+\thanks{The authors are with \"Ozye\u{g}in University, Istanbul, Turkey.
+CS~423 Computer Vision term project, Fall 2026.}}
 
 \maketitle
 

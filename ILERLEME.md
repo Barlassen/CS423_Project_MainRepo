@@ -12,8 +12,8 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | C — Yöntemler | Üçümüz | ✅ C1-C11 |
 | D — Tam değerlendirme | Barlas | ✅ D1-D4 |
 | E — Analiz | Cihangir | ✅ E1-E3 |
-| G — README | Herkes | ✅ Cihangir G2, Barlas G3 · kalan: Gürsel G1 |
-| F — Rapor | Sırayla | Metin kampüs setsiz hazır (9 sayfa) · commit dosyaları hazırlanacak |
+| G — README | Herkes | ✅ G2, G3 · **Sırada:** [Gürsel G1](paketler/gursel/README.md) |
+| F — Rapor | Sırayla | Dosyalar hazır (F1-F7) · **Sırada:** [Barlas F1](paketler/barlas/README.md), sonra Gürsel F2-F3 |
 | Sunum | Hepimiz | — |
 
 ## 16 Aralık
@@ -25,7 +25,12 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 - Raporda boş kalanlar: Gürsel ve Cihangir'in soyadları, katkı beyanı, AI beyanı.
 - Bölümler artık `report/` altında düzenleniyor. `sync_sections.sh` çalıştırılmasın, eski metni geri getirir.
 - Barlas G3'ü attı (README'de M3, M4 ve tam değerlendirme).
-- Kalan: Gürsel G1 (protokol düzeltmesiyle birlikte, dosyaları hazırlanacak), rapor, sunum.
+- **G1 ve rapor commit'lerinin (F1-F7) dosyaları hazır.** Güncel DocLoc'un temiz bir kopyasında sırayla denendi,
+  125 test geçiyor, rapor bu dosyalardan derleniyor (9 sayfa).
+- Yönergeye göre rapor düzeltildi: IEEE **journal** formatı (önceki conference'tı), Times yazı tipi, girişe katkı ve
+  sonuç özeti, kullanılan kütüphanelere atıf (OpenCV, PyTorch, Segmentation Models PyTorch, timm, Shapely).
+- F8'i herkes kendisi yazacak: katkısı ve AI'ı gerçekte ne için kullandığı. Plandaki AI listesi yalnızca taslaktı.
+- Sıra: F1 Barlas → F2, F3 Gürsel → F4 Cihangir → F5 Barlas → F6 Cihangir → F7 Barlas → F8 herkes → F9 Barlas.
 
 ## 15 Aralık
 

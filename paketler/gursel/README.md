@@ -1,4 +1,4 @@
-# Gürsel: 12 commit
+# Gürsel: 15 commit
 
 Her klasör bir commit. Dosyalar hazır; sırayla kopyala, test et, commit'le, push et.
 Dosyaları buradan al, eski parça repodan değil.
@@ -191,14 +191,68 @@ git push
 
 ### G1
 
-README'ye kendi bölümün.
+README'ye kurulum, veri hazırlama ve M1; protokolde eski repolara kalan atıfların düzeltilmesi; M1 grafiği. Önce `CS423_Project_MainRepo` klasöründe `git pull` yap.
 
 ```bash
 git pull --rebase
-cat ../CS423_Project_MainRepo/paketler/gursel/G1/README_EK.md >> README.md
+cp -R ../CS423_Project_MainRepo/paketler/gursel/G1/. .
 pip install -q -e ".[dev]"
 pytest -q
 git add -A
 git commit -m "Document M1 and evaluation in README"
 git push
 ```
+
+## Rapor: Barlas F1'i push edince
+
+Önce `CS423_Project_MainRepo` klasöründe `git pull` yap, dosyalar yeni eklendi.
+Sıra önemli: F1 → F2 → F3 → F4 → F5 → F6 → F7 → F8 → F9. Sıran gelmeden atma.
+Bu commit'lerde kod değişmiyor, `pytest` gerekmiyor.
+
+### F2
+
+Ortak LaTeX ayarları, kaynakça, giriş ve ilgili çalışmalar.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/gursel/F2/. .
+git add -A
+git commit -m "Add preamble, bibliography, introduction and related work"
+git push
+```
+
+### F3
+
+Veri, protokol ve M1 bölümleri.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/gursel/F3/. .
+git add -A
+git commit -m "Add data, protocol and M1 sections"
+git push
+```
+
+**Push edince Cihangir'e haber ver.**
+
+### F8
+
+Barlas F7'yi push edince. `report/acknowledgement.tex` dosyasını aç, **kendi adının geçtiği iki `\TBD{...}` satırını** silip yerine kendi cümlelerini yaz. Başkasının satırına dokunma.
+
+- **Katkı:** görev dağılımına göre örnek, gerçekte yaptığına göre düzelt:
+  `G\"ursel Cesur: data pipeline, evaluation code and the M1 baseline; introduction, related work, data, protocol and M1 sections.`
+- **AI kullanımı:** hangi aracı gerçekte ne için kullandıysan onu yaz. Biçim: `G\"ursel used <araç> for <ne için>.`
+
+```bash
+git pull --rebase
+```
+
+Dosyayı düzenleyip kaydet, sonra:
+
+```bash
+git add -A
+git commit -m "Add contribution and AI statement for Gürsel"
+git push
+```
+
+**Push edince Cihangir'e haber ver.**

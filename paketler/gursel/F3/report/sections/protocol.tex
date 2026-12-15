@@ -1,0 +1,71 @@
+\section{Evaluation Protocol}
+\label{sec:protocol}
+
+Every method takes a BGR image at full resolution and returns four
+corners in input-image pixels, or no detection. Corners may lie outside the
+image, and any resizing happens inside the method. One evaluation code
+computes every metric from these corners.
+
+\subsection{Tuning and training}
+
+The learned models are trained on the SmartDoc training split with an input
+size of 384 pixels, with checkpoints selected on the validation split. Each is trained with three random seeds, and we report the mean and
+standard deviation over seeds. Each classical method has two main thresholds,
+chosen by grid search on the validation split. The test splits are used once,
+with all settings fixed.
+
+\subsection{Jaccard index}
+
+Let $G$ be the ground-truth quadrilateral and $P$ the predicted one. On
+SmartDoc we follow the benchmark \cite{burie2015smartdoc} and measure
+overlap in the reference document frame. With $w\times h$ the size of
+the reference page and $H$ the homography that maps the ground-truth corners
+to the corners of the rectangle $R=[0,w]\times[0,h]$,
+\begin{equation}
+\JIdoc(P,G) = \frac{|H(P)\cap R|}{|H(P)\cup R|},
+\end{equation}
+where $|\cdot|$ is the polygon area, computed with Shapely \cite{shapely}. This weights all parts of the page
+equally, regardless of their distance from the camera. On MIDV-500
+we use the overlap in image coordinates,
+\begin{equation}
+\JIimg(P,G) = \frac{|P\cap G|}{|P\cup G|}.
+\end{equation}
+Neither polygon is clipped to the image: when part of the document is outside
+the frame, as in the MIDV-500 PS/PA clips, a method gets full credit only if
+it places the hidden corners correctly. Self-intersecting predictions are
+repaired, and a missing detection counts as
+$\JI=0$. For each test set we report the mean $\JI$ over frames and the share
+of frames with $\JI\ge0.9$, which shows how often the scan would be usable.
+
+\subsection{Corner error}
+
+We also report the mean corner distance normalized by the page size. With $g_i$ the ground-truth corners in
+document order, $p_i$ the predicted corners and $d$ the mean diagonal length
+of $G$,
+\begin{equation}
+\CE(P,G) = \min_{k\in\{0,1,2,3\}} \frac{1}{4d}\sum_{i=0}^{3}
+\left\| p_{(i+k)\bmod 4} - g_i \right\|_2 .
+\end{equation}
+The minimum over the four cyclic shifts makes the error independent of the
+starting corner. It is computed in image coordinates on both
+test sets and averaged over detected frames, with missing detections counted
+separately.
+
+\subsection{Speed and size}
+
+Time is measured on the CPU of an Apple M2 laptop with 16\,GB of memory, also
+for the learned models, which are trained on the GPU. The timer wraps only the
+call that maps an image to corners, so resizing and post-processing inside
+the method are included, but image decoding and metric computation are not.
+In a separate run with nothing else running, every method processes the same
+500 evenly spaced SmartDoc test frames after 10 warm-up frames, once with one
+thread for PyTorch and OpenCV and once with the library defaults. We report
+the median and mean time per frame and, for the learned models, the number of
+parameters and the size of the stored weights.
+
+\subsection{Failure analysis}
+
+Every metric is also broken down by SmartDoc background, document type and
+MIDV-500 capture condition. A frame counts as a failure if
+$\JI<0.9$ or no detection is returned. We group each method's failures into
+recurring modes by inspection and show examples.

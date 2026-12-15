@@ -1,0 +1,54 @@
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Benchmarks}
+
+SmartDoc 2015 Challenge~1 \cite{burie2015smartdoc}, the standard benchmark
+for document localization in smartphone video, films A4 pages on five
+backgrounds and annotates the four page corners in every frame. The score is the Jaccard index in the
+reference document frame, averaged over frames. The winning
+entry, LRDE, and the third-ranked SmartEngines reached at least 0.97 on
+backgrounds 01 to 04, but only 0.86 and 0.69 on background 05, where the page
+is strongly occluded and lies on a stack of other papers. MIDV-500
+\cite{arlazarov2019midv500} films 50 identity document types under five
+capture conditions with two phones. Its small, glossy and often partly visible
+documents make it a harder test of generalization than SmartDoc.
+
+\subsection{Classical localization}
+
+Most classical methods start from a Canny edge map \cite{canny1986}. The
+simplest close small gaps and take the largest contour that approximates a
+convex quadrilateral, which is fast but sensitive to broken page borders and
+to objects touching the page. Line-based methods build the quadrilateral from
+Hough lines \cite{duda1972hough}. Tropin et~al.\ \cite{tropin2021hough} split
+the lines into roughly horizontal and roughly vertical groups, enumerate pairs
+from each group, discard geometrically implausible candidates, and score the
+rest by edge support along their sides and a colour contrast term. A second
+search over three lines handles a side that is occluded or outside the frame.
+Corners are line intersections and may lie outside the image, so a partly
+cut-off page can still be localized. \Mtwo follows this design in
+simplified form.
+
+\subsection{Learned localization}
+
+Learned methods regress the corners directly or derive them from a dense
+output. LDRNet \cite{wu2022ldrnet} regresses the four corners and additional
+border points with a lightweight mobile network and reports a Jaccard index
+of 0.985 on SmartDoc and 0.986 on background 05. HU-PageScan
+\cite{dasneves2020hupagescan} segments the page with a fully convolutional
+network in the style of U-Net \cite{ronneberger2015unet} and reports 0.992
+overall on SmartDoc, without results per background. Corner heatmaps, the
+standard output of keypoint detectors such as stacked hourglass networks
+\cite{newell2016hourglass}, keep the spatial structure that direct regression
+discards, and a soft-argmax turns each heatmap into a sub-pixel corner.
+MobileNetV3 \cite{howard2019mobilenetv3} is a common encoder for cheap
+inference; we use it in both learned methods so that they differ only in the
+output head.
+
+\subsection{Gap}
+
+Learned results nearly saturate SmartDoc but are measured with different input
+sizes and hardware and rarely on a second dataset; classical methods are
+usually compared only by their overall score. We
+evaluate both families under one protocol, on SmartDoc and
+on MIDV-500, on which no method was tuned, and break the errors down by capture condition.

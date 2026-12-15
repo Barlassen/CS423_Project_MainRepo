@@ -1,4 +1,4 @@
-# Barlas: 10 commit
+# Barlas: 15 commit
 
 Her klasör bir commit. Dosyalar hazır; sırayla kopyala, test et, commit'le, push et.
 Dosyaları buradan al, eski parça repodan değil.
@@ -172,3 +172,82 @@ git add -A
 git commit -m "Document M3, M4 and full evaluation in README"
 git push
 ```
+
+## Rapor: hemen başlayabilirsin
+
+Önce `CS423_Project_MainRepo` klasöründe `git pull` yap, dosyalar yeni eklendi.
+Sıra önemli: F1 → F2 → F3 → F4 → F5 → F6 → F7 → F8 → F9. Sıran gelmeden atma.
+Bu commit'lerde kod değişmiyor, `pytest` gerekmiyor.
+
+### F1
+
+Ana dosya ve boş katkı/AI beyanı. Tüm bölümler gelene kadar derlenmez, normal.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/barlas/F1/. .
+git add -A
+git commit -m "Add IEEE report skeleton"
+git push
+```
+
+**Push edince Gürsel'e haber ver.**
+
+Cihangir F4'ü push edince:
+
+### F5
+
+M3, M4 ve sonuçlar.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/barlas/F5/. .
+git add -A
+git commit -m "Add learned methods and results sections"
+git push
+```
+
+**Push edince Cihangir'e haber ver.**
+
+Cihangir F6'yı push edince:
+
+### F7
+
+Özet.
+
+```bash
+git pull --rebase
+cp -R ../CS423_Project_MainRepo/paketler/barlas/F7/. .
+git add -A
+git commit -m "Add abstract"
+git push
+```
+
+**Push edince Gürsel'e haber ver.**
+
+### F8
+
+Cihangir kendi F8'ini push edince. `report/acknowledgement.tex` dosyasını aç, **kendi adının geçtiği iki `\TBD{...}` satırını** silip yerine kendi cümlelerini yaz. Başkasının satırına dokunma.
+
+- **Katkı:** görev dağılımına göre örnek, gerçekte yaptığına göre düzelt:
+  `Barlas \c{S}en: the M3 and M4 models, training, the full evaluation and CPU timing; learned methods and results sections.`
+- **AI kullanımı:** hangi aracı gerçekte ne için kullandıysan onu yaz. Biçim: `Barlas used <araç> for <ne için>.`
+
+```bash
+git pull --rebase
+```
+
+Dosyayı düzenleyip kaydet, sonra:
+
+```bash
+git add -A
+git commit -m "Add contribution and AI statement for Barlas"
+git push
+```
+
+Sonda kalan ortak satır (`All: ...`) yönergenin istediği cümle: önerilerin yazarlarca gözden geçirilip doğrulandığı. Üçünüz de kendi kısmınızı kontrol ettikten sonra bu satırı da sen yaz.
+
+### F9
+
+Herkesin F8'i gelince `report/main.tex` derlenir, sayfa sayısı (6-10) ve boş kalan `[TBD]` kontrol edilir,
+`report/main.pdf` eklenir. Mesaj: `Build report and fix layout`
