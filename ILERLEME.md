@@ -12,8 +12,8 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | C — Yöntemler | Üçümüz | ✅ C1-C11 |
 | D — Tam değerlendirme | Barlas | ✅ D1-D4 |
 | E — Analiz | Cihangir | ✅ E1-E3 |
-| G — README | Herkes | ✅ G2, G3 · **Sırada:** [Gürsel G1](paketler/gursel/README.md) |
-| F — Rapor | Sırayla | ✅ F1 · **Sırada:** [Gürsel F2-F3](paketler/gursel/README.md), sonra Cihangir F4 |
+| G — README | Herkes | ✅ G1-G3 |
+| F — Rapor | Sırayla | ✅ F1-F5 · **Sırada:** [Cihangir F6](paketler/cihangir/README.md), sonra Barlas F7 |
 | Sunum | Hepimiz | — |
 
 ## 16 Aralık
@@ -31,6 +31,8 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
   sonuç özeti, kullanılan kütüphanelere atıf (OpenCV, PyTorch, Segmentation Models PyTorch, timm, Shapely).
 - F8'i herkes kendisi yazacak: katkısı ve AI'ı gerçekte ne için kullandığı. Plandaki AI listesi yalnızca taslaktı.
 - Barlas F1'i attı (rapor iskeleti).
+- Gürsel G1, F2 ve F3'ü, Cihangir F4'ü, Barlas F5'i attı. Kod ve README tamam, 125 test geçiyor.
+- Herkes F8 cümlelerini (katkı ve gerçek AI kullanımı) şimdiden hazırlasın.
 - Sıra: F1 Barlas → F2, F3 Gürsel → F4 Cihangir → F5 Barlas → F6 Cihangir → F7 Barlas → F8 herkes → F9 Barlas.
 
 ## 15 Aralık

@@ -152,7 +152,7 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 
 | # | Kim | Commit |
 |---|---|---|
-| G1 | Gürsel | Document M1 and evaluation in README |
+| G1 ✅ | Gürsel | Document M1 and evaluation in README |
 | G2 ✅ | Cihangir | Document M2 and error analysis in README |
 | G3 ✅ | Barlas | Document M3, M4 and full evaluation in README |
 
@@ -163,10 +163,10 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 | # | Kim | Commit | Dosyalar |
 |---|---|---|---|
 | F1 ✅ | Barlas | Add IEEE report skeleton | `report/main.tex`, `report/README.md`, boş `abstract.tex`, `acknowledgement.tex` |
-| F2 | Gürsel | Add preamble, bibliography, introduction and related work | `report/preamble.tex`, `references.bib`, `sections/introduction.tex`, `sections/related_work.tex` |
-| F3 | Gürsel | Add data, protocol and M1 sections | `sections/data.tex`, `protocol.tex`, `method_m1.tex`, `figures/m1_grid.png` |
-| F4 | Cihangir | Add M2 section | `sections/method_m2.tex`, `figures/m2_sensitivity.png` |
-| F5 | Barlas | Add learned methods and results sections | `sections/method_m3_m4.tex`, `results.tex`, `tables/summary_table.tex`, `tables/cpu_timing.tex` |
+| F2 ✅ | Gürsel | Add preamble, bibliography, introduction and related work | `report/preamble.tex`, `references.bib`, `sections/introduction.tex`, `sections/related_work.tex` |
+| F3 ✅ | Gürsel | Add data, protocol and M1 sections | `sections/data.tex`, `protocol.tex`, `method_m1.tex`, `figures/m1_grid.png` |
+| F4 ✅ | Cihangir | Add M2 section | `sections/method_m2.tex`, `figures/m2_sensitivity.png` |
+| F5 ✅ | Barlas | Add learned methods and results sections | `sections/method_m3_m4.tex`, `results.tex`, `tables/summary_table.tex`, `tables/cpu_timing.tex` |
 | F6 | Cihangir | Add error analysis and conclusion | `sections/error_analysis.tex`, `conclusion.tex`, `tables/breakdown.tex`, `midv500_condition_mean_ji.tex`, `prediction_shapes.tex`, `figures/gallery_overview.jpg` |
 | F7 | Barlas | Add abstract | `abstract.tex` (birlikte yazılır, Barlas commit'ler) |
 | F8 | Gürsel → Cihangir → Barlas | Add contribution and AI statement for <ad> | `acknowledgement.tex` (herkes kendi satırını, sırayla) |
