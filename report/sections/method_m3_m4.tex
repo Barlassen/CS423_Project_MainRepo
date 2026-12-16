@@ -62,8 +62,8 @@ like \Mthree, never places a corner outside the image.
 \subsection{Training}
 
 Both models are trained on every fifth frame of the SmartDoc training split
-(documents 001 to 003, 3018 frames) and validated on every fifth frame of
-document 004 (994 frames). Both splits are resized once to $384\times384$
+(pages 001 to 003, 3018 frames) and validated on every fifth frame of
+page 004 (994 frames). Both splits are resized once to $384\times384$
 and cached. Augmentation consists of a random homography (rotation, scale,
 shift and corner jitter, probability 0.7), contrast, brightness and colour
 changes, and Gaussian blur. We

@@ -237,17 +237,20 @@ git push
 
 ### F8
 
-Barlas F7'yi push edince. `report/acknowledgement.tex` dosyasını aç, **kendi adının geçtiği iki `\TBD{...}` satırını** silip yerine kendi cümlelerini yaz. Başkasının satırına dokunma.
-
-- **Katkı:** görev dağılımına göre örnek, gerçekte yaptığına göre düzelt:
-  `G\"ursel Cesur: data pipeline, evaluation code and the M1 baseline; introduction, related work, data, protocol and M1 sections.`
-- **AI kullanımı:** hangi aracı gerçekte ne için kullandıysan onu yaz. Biçim: `G\"ursel used <araç> for <ne için>.`
+✅ Barlas F7'yi attı, sıra sende. Önce [rapor düzeltmelerini](../../notlar/03-rapor-duzeltmeleri.md) ve kendi bölümlerini oku.
 
 ```bash
 git pull --rebase
 ```
 
-Dosyayı düzenleyip kaydet, sonra:
+Sonra `report/acknowledgement.tex` dosyasını aç, **kendi adının geçtiği iki `\TBD{...}` satırını** silip yerine kendi cümlelerini yaz. Başkasının satırına dokunma.
+
+- **Katkı:** görev dağılımına göre örnek, gerçekte yaptığına göre düzelt:
+  `G\"ursel Cesur: data pipeline, evaluation code and the M1 baseline; introduction, related work, data, protocol and M1 sections.`
+- **AI kullanımı:** hangi aracı gerçekte ne için kullandıysan onu yaz. Biçim: `G\"ursel used <araç> for <ne için>.`
+  Kod, commit dosyası ya da rapor metni AI ile hazırlandıysa onu da yaz.
+
+Kaydettikten sonra:
 
 ```bash
 git add -A

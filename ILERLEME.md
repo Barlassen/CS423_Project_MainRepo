@@ -13,7 +13,7 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | D — Tam değerlendirme | Barlas | ✅ D1-D4 |
 | E — Analiz | Cihangir | ✅ E1-E3 |
 | G — README | Herkes | ✅ G1-G3 |
-| F — Rapor | Sırayla | ✅ F1-F5 · **Sırada:** [Cihangir F6](paketler/cihangir/README.md), sonra Barlas F7 |
+| F — Rapor | Sırayla | ✅ F1-F7 · **Sırada:** [Gürsel F8](paketler/gursel/README.md), sonra Cihangir, sonra Barlas |
 | Sunum | Hepimiz | — |
 
 ## 16 Aralık
@@ -32,6 +32,9 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 - F8'i herkes kendisi yazacak: katkısı ve AI'ı gerçekte ne için kullandığı. Plandaki AI listesi yalnızca taslaktı.
 - Barlas F1'i attı (rapor iskeleti).
 - Gürsel G1, F2 ve F3'ü, Cihangir F4'ü, Barlas F5'i attı. Kod ve README tamam, 125 test geçiyor.
+- Cihangir F6'yı, Barlas F7'yi attı. Rapor DocLoc'tan derleniyor: 9 sayfa, boş kalan yalnızca F8.
+- **Raporda ifade düzeltmeleri yapıldı (Barlas, beş bölüm ve özet).** Ne değişti, kim ne yapacak:
+  [notlar/03-rapor-duzeltmeleri.md](notlar/03-rapor-duzeltmeleri.md)
 - Herkes F8 cümlelerini (katkı ve gerçek AI kullanımı) şimdiden hazırlasın.
 - Sıra: F1 Barlas → F2, F3 Gürsel → F4 Cihangir → F5 Barlas → F6 Cihangir → F7 Barlas → F8 herkes → F9 Barlas.
 

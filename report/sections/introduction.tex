@@ -34,9 +34,9 @@ spirit of stacked hourglass networks \cite{newell2016hourglass} (\Mfour). A
 shared homography step rectifies the page, with the aspect ratio estimated
 from the four corners \cite{zhang2007whiteboard}.
 
-The learned models are trained only on SmartDoc documents not used for
-testing, and the classical thresholds are tuned on a separate validation
-document. Every method is tested on held-out SmartDoc documents and on a subset
+The learned models are trained only on SmartDoc pages not used for
+testing, and the classical thresholds are tuned on separate validation
+pages. Every method is tested on held-out SmartDoc pages and on a subset
 of MIDV-500 identity documents \cite{arlazarov2019midv500} that covers all of
 its capture conditions. We report overlap, corner error, CPU time and model
 size, and group the failures by capture condition.
@@ -44,7 +44,7 @@ size, and group the failures by capture condition.
 Our contributions are a common evaluation of the four detectors, with three
 training seeds for each learned model, and a failure analysis by capture
 condition. On SmartDoc the learned methods lead (0.984 for \Mthree against
-0.782 for \Mone), but on MIDV-500 the order reverses and \Mtwo is the best
+0.782 for \Mone), but on MIDV-500 the ranking changes and \Mtwo is the best
 with 0.690 against 0.414 for \Mthree.
 
 Section~\ref{sec:related} reviews related work, Section~\ref{sec:data}

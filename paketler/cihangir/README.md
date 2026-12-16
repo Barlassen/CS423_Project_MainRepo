@@ -169,17 +169,20 @@ git push
 
 ### F8
 
-Gürsel kendi F8'ini push edince. `report/acknowledgement.tex` dosyasını aç, **kendi adının geçtiği iki `\TBD{...}` satırını** silip yerine kendi cümlelerini yaz. Başkasının satırına dokunma.
-
-- **Katkı:** görev dağılımına göre örnek, gerçekte yaptığına göre düzelt:
-  `Cihangir Akg\"un: the M2 method, threshold sensitivity and the error analysis; M2, error analysis and conclusion sections.`
-- **AI kullanımı:** hangi aracı gerçekte ne için kullandıysan onu yaz. Biçim: `Cihangir used <araç> for <ne için>.`
+Gürsel kendi F8'ini push edince. Önce [rapor düzeltmelerini](../../notlar/03-rapor-duzeltmeleri.md) ve kendi bölümlerini oku.
 
 ```bash
 git pull --rebase
 ```
 
-Dosyayı düzenleyip kaydet, sonra:
+Sonra `report/acknowledgement.tex` dosyasını aç, **kendi adının geçtiği iki `\TBD{...}` satırını** silip yerine kendi cümlelerini yaz. Başkasının satırına dokunma.
+
+- **Katkı:** görev dağılımına göre örnek, gerçekte yaptığına göre düzelt:
+  `Cihangir Akg\"un: the M2 method, threshold sensitivity and the error analysis; M2, error analysis and conclusion sections.`
+- **AI kullanımı:** hangi aracı gerçekte ne için kullandıysan onu yaz. Biçim: `Cihangir used <araç> for <ne için>.`
+  Kod, commit dosyası ya da rapor metni AI ile hazırlandıysa onu da yaz.
+
+Kaydettikten sonra:
 
 ```bash
 git add -A

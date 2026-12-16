@@ -167,8 +167,8 @@ B, C, D, E ve G commit'lerinin dosyaları ve komutları MainRepo'da hazır: `pak
 | F3 ✅ | Gürsel | Add data, protocol and M1 sections | `sections/data.tex`, `protocol.tex`, `method_m1.tex`, `figures/m1_grid.png` |
 | F4 ✅ | Cihangir | Add M2 section | `sections/method_m2.tex`, `figures/m2_sensitivity.png` |
 | F5 ✅ | Barlas | Add learned methods and results sections | `sections/method_m3_m4.tex`, `results.tex`, `tables/summary_table.tex`, `tables/cpu_timing.tex` |
-| F6 | Cihangir | Add error analysis and conclusion | `sections/error_analysis.tex`, `conclusion.tex`, `tables/breakdown.tex`, `midv500_condition_mean_ji.tex`, `prediction_shapes.tex`, `figures/gallery_overview.jpg` |
-| F7 | Barlas | Add abstract | `abstract.tex` (birlikte yazılır, Barlas commit'ler) |
+| F6 ✅ | Cihangir | Add error analysis and conclusion | `sections/error_analysis.tex`, `conclusion.tex`, `tables/breakdown.tex`, `midv500_condition_mean_ji.tex`, `prediction_shapes.tex`, `figures/gallery_overview.jpg` |
+| F7 ✅ | Barlas | Add abstract | `abstract.tex` (birlikte yazılır, Barlas commit'ler) |
 | F8 | Gürsel → Cihangir → Barlas | Add contribution and AI statement for <ad> | `acknowledgement.tex` (herkes kendi satırını, sırayla) |
 | F9 | Barlas | Build report and fix layout | PDF derlenir, 6-10 sayfa kontrolü, taşan tablo/şekil düzeltmesi |
 

@@ -5,12 +5,13 @@ one protocol: a Canny contour baseline (M1), a Hough quadrilateral search
 (M2), a U-Net that segments the page (M3) and a network that predicts one
 heatmap per corner (M4), both learned models on a MobileNetV3 encoder. We
 train on SmartDoc 2015 with a split by page, tune the classical thresholds on
-validation only, and test on a held-out SmartDoc page and on ten document
-types of MIDV-500. On SmartDoc, M3 reaches a Jaccard index of
+validation only, and test on six held-out SmartDoc pages and on ten
+document types of MIDV-500. On SmartDoc, M3 reaches a Jaccard index of
 $0.984\pm0.001$ over three seeds, against 0.782 for M1 and 0.767 for M2, and
 the learned models keep above 0.93 on the occluded background where the
-classical ones collapse. On MIDV-500 the order reverses: M2 scores 0.690,
-M3 $0.414\pm0.092$ and M4 $0.275\pm0.059$. We group the failures into low
+classical ones collapse. On MIDV-500 the ranking changes: M2 is best
+with 0.690, ahead of M3 ($0.414\pm0.092$), M4 ($0.275\pm0.059$) and M1
+(0.242). We group the failures into low
 contrast, cluttered background, hand occlusion and corners outside the frame,
 and report single-thread CPU time per frame, from 4.3~ms for M1 to 157~ms
 for M3.
