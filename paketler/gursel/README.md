@@ -206,7 +206,7 @@ git push
 ## Rapor: Barlas F1'i push edince
 
 Önce `CS423_Project_MainRepo` klasöründe `git pull` yap, dosyalar yeni eklendi.
-Sıra önemli: F1 → F2 → F3 → F4 → F5 → F6 → F7 → F8 → F9. Sıran gelmeden atma.
+Sıra önemli: F1 → F2 → F3 → F4 → F5 → F6 → F7 → F8 → F9. Sıran gelmeden atma (F8 hariç: onda sıra yok).
 Bu commit'lerde kod değişmiyor, `pytest` gerekmiyor.
 
 ### F2
@@ -237,7 +237,7 @@ git push
 
 ### F8
 
-✅ Barlas F7'yi attı, sıra sende. Önce [rapor düzeltmelerini](../../notlar/03-rapor-duzeltmeleri.md) ve kendi bölümlerini oku.
+✅ Barlas F8'i attı. **Sıra beklemene gerek yok, hazırsan at.** Önce [rapor düzeltmelerini](../../notlar/03-rapor-duzeltmeleri.md) ve kendi bölümlerini oku.
 
 ```bash
 git pull --rebase
