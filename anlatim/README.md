@@ -3,6 +3,9 @@
 Proje: *Where Does Geometry Break? Classical vs. Learned Document Localization*.
 Her bölüm ayrı bir oturumda anlatılır ve buraya eklenir. Plan: [../COMMIT_PLANI.md](../COMMIT_PLANI.md)
 
+**Tek dosyada bütün proje:** [Türkçe](02-projenin-tamami.md) · [English](02-full-project-en.md) (17 Aralık).
+Aşağıdaki 2-14 bölümlerinin hepsini kısa haliyle kapsar.
+
 | # | Bölüm | Kimin kısmı | Durum |
 |---|---|---|---|
 | 1 | [Problem: görüntü, köşeler, perspektif, iki yöntem ailesi](01-problem.md) | Ortak | ✅ |
