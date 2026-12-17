@@ -58,7 +58,9 @@ As for \Mone, two thresholds control most of the behaviour: $t_{\mathrm{c}}$
 decides which gradients become edges, and $t_{\mathrm{h}}$ how many votes a
 segment needs. A low $t_{\mathrm{h}}$ returns many short segments from text
 and texture, which raises the chance of a wrong candidate; a high one can
-drop a weak page border. All other constants were fixed during development.
+drop a weak page border. The other constants were set by hand during
+development, using synthetic images and every 50th SmartDoc validation frame
+(114 frames); no test frame was used to choose them.
 We select the two thresholds by grid search over
 $t_{\mathrm{c}}\in\{10,15,20,30,40,50,75,100,150\}$ and
 $t_{\mathrm{h}}\in\{10,20,30,40,50,60,80,100\}$, maximizing the mean
