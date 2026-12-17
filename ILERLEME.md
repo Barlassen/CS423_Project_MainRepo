@@ -34,8 +34,10 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 - **F8 bitti:** herkes kendi satırını yazdı, ortak cümle eklendi (`df320fa`, Barlas). Raporda boş yer yok, 9 sayfa.
   **Gürsel ve Cihangir:** ortak cümle üçümüz adına "önerileri inceledik ve doğruladık" diyor. Okuyun, katılmıyorsanız bugün söyleyin.
 - `d81b4dc` (Barlas): raporda dört cümle sadeleştirildi (Related Work, Results, Conclusion). Anlam ve sayılar değişmedi.
-- **Teslim dosyaları hazırlandı (`df320fa`):** rapor PDF'i ve kod ZIP'i (7,4 MB). ZIP ayrı klasöre açılıp denendi, 125 test geçti.
-- Kalanlar: README'ye model ağırlıkları için link (yönerge istiyor, sonra ZIP yenilenecek), LMS'e yükleme, sunum provası. **Teslim 18 Aralık.**
+- **Model ağırlıkları yayımlandı:** DocLoc'ta ayrı `weights` dalında (M3 ve M4, üçer seed). Link README'de (`c4d82b3`, Barlas),
+  giriş yapmadan indirilip denendi. Bu dal silinmesin, ana dalla birleştirilmesin.
+- **Teslim dosyaları hazır (`c4d82b3`):** rapor PDF'i ve kod ZIP'i (7,4 MB). ZIP ayrı klasöre açılıp denendi, 125 test geçti.
+- Kalanlar: LMS'e yükleme (Barlas), sunum provası. **Teslim 18 Aralık.**
 
 ## 16 Aralık
 
