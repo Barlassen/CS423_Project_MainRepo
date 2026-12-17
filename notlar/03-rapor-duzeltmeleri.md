@@ -16,6 +16,29 @@ yanlış ya da fazla iddialıydı. Barlas hepsini DocLoc'ta düzeltti: `683d103`
 | `conclusion.tex` | Cihangir | MIDV-500'deki düşüşün nedeni kesin: alan değişimi | Ana neden gibi görünüyor, ama parçalarını ayrı ayrı test etmedik | Hata analizinde de nedenleri ayırmadığımızı söylüyoruz |
 | Özet, giriş, sonuç | Hepimiz | MIDV-500'de "the order reverses" | "the ranking changes" | M2 birinci ama M1 sonuncu, tam tersine dönüş yok |
 
+## 17 Aralık düzeltmeleri (`061d9c9`)
+
+Rapor yönergenin zorunlu maddeleriyle karşılaştırıldı. Eksikler ve hatalı ifadeler DocLoc'ta düzeltildi.
+
+| Dosya | Sahibi | Ne değişti? | Neden |
+|---|---|---|---|
+| `data.tex` | Gürsel | "Licensing and privacy" bölümü eklendi | Yönerge (bölüm 3) veri lisansı ve gizliliğini istiyor |
+| `related_work.tex` | Gürsel | M3 ve M4 "decoder, output and loss" bakımından farklı | "Yalnızca çıkışları farklı" doğru değildi |
+| `method_m2.tex` | Cihangir | Olasılıksal Hough için Matas vd. (2000) atfı | Önceki atıf klasik Hough makalesiydi |
+| `error_analysis.tex` | Cihangir | Elde tutulan kartta M4, M1'den "daha iyi değil" | Fark (0.361 ± 0.052 ve 0.365) anlamlı değil |
+| `conclusion.tex` | Cihangir | "Öğrenen yöntemler M1'den fazla kaybediyor" yerine "diğer üçü puanının yarısından fazlasını kaybediyor" | M3'ün üç denemesinden ikisi M1'den az kaybediyor |
+| `conclusion.tex` | Cihangir | M2'nin bozulduğu yerlerden "elde tutma" çıktı; öğrenen yöntemlerin düz masada iyi olduğu eklendi | M2'nin eldeki puanı (0.688) ortalamasıyla (0.690) aynı |
+| `results.tex` | Barlas | "Sıralama tamamen değişiyor" yerine "M2 sonunculuktan birinciliğe çıkıyor" | Diğer üçünün kendi arasındaki sırası aynı |
+| `method_m3_m4.tex` | Barlas | Repo linki eklendi | "Kod repomuzda" deniyordu, link yoktu |
+
+**Sunumda sorulursa, MIDV-500 ve gizlilik:** kaynak görseller Wikimedia Commons'tan, kamu malı ya da
+açık lisanslı. Kâğıda basılıp lamine edilmiş örnekler çekilmiş, gerçek kimlik kartları değil
+(MIDV-500 makalesi). Makale kişilerin hayali olduğunu söylemiyor, biz de söylemeyelim. SmartDoc: CC BY 4.0.
+
+**Hata örneği görselleri:** AI'a ürettirilmiş görsel kullanılmaz. Gerçek örnekler DocLoc'ta
+`results/error_analysis/` ve `report/figures/gallery_overview.jpg` içinde. Bunlar en kötü karelerdir,
+slaytta bunu belirtin.
+
 ## Kim ne yapacak?
 
 Herkes önce DocLoc'ta `git pull --rebase` yapsın.

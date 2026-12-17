@@ -2,7 +2,7 @@
 \label{sec:m3m4}
 
 Both learned methods share the encoder, input and training data and differ
-only in the output head. \Mthree predicts a page mask and fits a
+in the decoder, the output and the loss. \Mthree predicts a page mask and fits a
 quadrilateral to it, in the style of HU-PageScan
 \cite{dasneves2020hupagescan}. \Mfour predicts one heatmap per corner, as in
 keypoint detection \cite{newell2016hourglass}, and reads the corners off the
@@ -16,7 +16,8 @@ MobileNetV3-Large \cite{howard2019mobilenetv3} with ImageNet weights.
 We use PyTorch \cite{paszke2019pytorch} and take the encoder and the U-Net of
 \Mthree from Segmentation Models PyTorch \cite{iakubovskii2019smp}, which
 loads the encoder from timm \cite{wightman2019timm}. The \Mfour decoder, the
-losses, the post-processing and the training code are in our repository.
+losses, the post-processing and the training code are our own and are in our
+repository.\footnote{\url{https://github.com/Barlassen/CS423-DocLoc}}
 Corners are stored relative to the image width and height, so values outside
 $[0,1]$ represent corners outside the frame.
 
