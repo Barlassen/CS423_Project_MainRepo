@@ -23,6 +23,10 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
   Gürsel ve Cihangir kendi bölümlerindeki değişikliklere baksın: [notlar/03-rapor-duzeltmeleri.md](notlar/03-rapor-duzeltmeleri.md)
 - Barlas kendi F8 satırlarını attı (`a79c578`). **Gürsel ve Cihangir sıra beklemesin:** önce `git pull`, sonra yalnızca kendi iki satırı.
   Ortak cümleyi ("All") Barlas en son yazar.
+- **Projenin tamamı denetlendi.** Temiz kurulumda 125 test geçti, dört yöntem 243 karede yeniden çalıştırıldı (skorlar aynı),
+  rapordaki tablolar sonuç dosyalarıyla birebir aynı.
+- `7cb5d1a` (Barlas): README'ye sürümler, seed 1-2 eğitimi ve Şekil 3 komutu eklendi; raporda M4'ün kayıp fonksiyonu netleşti;
+  taslak öneri PDF'i DocLoc'tan silindi (teslim için gerekmiyor).
 - Kalanlar: F8 (Gürsel, Cihangir), F9 (Barlas), model ağırlıkları için link, sunum. **Teslim 18 Aralık.**
 
 ## 16 Aralık

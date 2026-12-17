@@ -53,11 +53,11 @@ from a stride-4 map and keeps the model differentiable with respect to the
 corner coordinates.
 
 The loss is the L1 distance between predicted and ground-truth normalized
-corners plus $0.01$ times the squared difference between each probability
-map and a Gaussian with $\sigma=2$ map pixels centred on the ground-truth
-corner. Corners outside the frame are left out of the heatmap term; the L1
+corners plus $0.01$ times the squared error, summed over the map, between
+each rescaled probability map and a Gaussian with peak 1 and $\sigma=2$ map
+pixels centred on the ground-truth corner. Corners outside the frame are left out of the heatmap term; the L1
 term still pulls them towards the border. Since the soft-argmax is a
-weighted mean of pixel centers, \Mfour always returns a quadrilateral and,
+weighted mean of pixel centres, \Mfour always returns a quadrilateral and,
 like \Mthree, never places a corner outside the image.
 
 \subsection{Training}
