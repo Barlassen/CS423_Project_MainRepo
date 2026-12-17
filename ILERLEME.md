@@ -27,6 +27,7 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
   rapordaki tablolar sonuç dosyalarıyla birebir aynı.
 - `7cb5d1a` (Barlas): README'ye sürümler, seed 1-2 eğitimi ve Şekil 3 komutu eklendi; raporda M4'ün kayıp fonksiyonu netleşti;
   taslak öneri PDF'i DocLoc'tan silindi (teslim için gerekmiyor).
+- **Sunum:** Barlas'ın 6 slaytı taslak olarak hazır (M3, M4, eğitim, doğruluk, hız, demo). Önizleme: `sunum/barlas_taslak.png`; görseller ve üreten betik `sunum/` altında. Ortak sunuma henüz eklenmedi.
 - Kalanlar: F8 (Gürsel, Cihangir), F9 (Barlas), model ağırlıkları için link, sunum. **Teslim 18 Aralık.**
 
 ## 16 Aralık
