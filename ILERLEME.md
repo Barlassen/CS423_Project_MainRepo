@@ -38,7 +38,8 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
   giriş yapmadan indirilip denendi. Bu dal silinmesin, ana dalla birleştirilmesin.
 - `feb90a9` (Gürsel): girişteki araştırma soruları ikiye ayrıldı, M1'in kontur kabul koşulu koddaki haliyle yazıldı. Koda göre kontrol edildi.
 - **Teslim dosyaları hazır (`feb90a9`):** rapor PDF'i ve kod ZIP'i (7,4 MB). ZIP ayrı klasöre açılıp denendi, 125 test geçti.
-- Kalanlar: LMS'e yükleme (Barlas), sunum provası. **Teslim 18 Aralık.**
+- **LMS'e yüklendi (Barlas, `feb90a9` sürümü).** Artık DocLoc'a commit atılmasın.
+- Kalan: sunum provası ve sunum.
 
 ## 16 Aralık
 
