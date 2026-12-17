@@ -31,7 +31,10 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
   karesi kullanılmış, test kareleri kullanılmamış. MIDV-500'e yalnızca sabitler seçildikten sonra, kodun çalıştığını görmek için
   bir kez bakılmış (100 kare). Sunumda sorulursa cevap bu. Cihangir `git pull` yapsın, `method_m2.tex` değişti.
 - **Sunum:** Barlas'ın 6 slaytı taslak olarak hazır (M3, M4, eğitim, doğruluk, hız, demo). Önizleme: `sunum/barlas_taslak.png`; görseller ve üreten betik `sunum/` altında. Ortak sunuma eklendi (Cihangir'in M2 slaytlarından sonra, konuşma notlarıyla); şablondan kalan dört slayt silindi.
-- Kalanlar: F8 (Gürsel, Cihangir), F9 (Barlas), model ağırlıkları için link, sunum. **Teslim 18 Aralık.**
+- **F8:** Gürsel (`9eafbe2`), Barlas (`c485e59`) ve Cihangir (`2678066`) kendi satırlarını yazdı. Boş kalan tek satır ortak cümle ("All"):
+  üçünüz de onaylayınca Barlas yazacak.
+- `d81b4dc` (Barlas): raporda dört cümle sadeleştirildi (Related Work, Results, Conclusion). Anlam ve sayılar değişmedi.
+- Kalanlar: ortak cümle, F9 (son PDF ve kod ZIP'i, Barlas), model ağırlıkları için link, sunum provası. **Teslim 18 Aralık.**
 
 ## 16 Aralık
 

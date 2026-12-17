@@ -54,7 +54,7 @@ TA) \Mthree still reaches 0.862 and 0.797, close to \Mtwo (0.805 and 0.848),
 but in the keyboard, hand and clutter clips it stays between 0.19 and 0.64
 while \Mtwo reaches 0.52 to 0.93. Our training data contain only A4 pages
 on five desk backgrounds, so a small, glossy identity card in front of a
-keyboard or held in a hand is far from anything the models have seen. \Mtwo
+keyboard or held in a hand is unlike the training data. \Mtwo
 needs no training data and depends only on straight edges, which the cards
 still have. In the clips where the card is partly outside the frame (PS,
 PA), all methods do poorly (0.07 to 0.39).
@@ -74,7 +74,7 @@ than half of its parameters, because its decoder stops at a quarter of the
 input resolution. More threads help the classical methods but barely help
 the learned ones; \Mfour is even slower with the default setting.
 
-On SmartDoc, \Mthree therefore buys about 0.2 in $\JIdoc$ over the classical
-methods for about eleven times the time of \Mtwo, and \Mfour gives most of
+On SmartDoc, \Mthree therefore gains about 0.2 in $\JIdoc$ over the classical
+methods but takes about eleven times as long as \Mtwo, and \Mfour gives most of
 that gain at less than half the cost of \Mthree. On MIDV-500 the extra time
-buys nothing: the cheaper \Mtwo is the most accurate method there.
+does not help: the cheaper \Mtwo is the most accurate method there.
