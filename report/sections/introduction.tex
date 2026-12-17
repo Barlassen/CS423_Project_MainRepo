@@ -19,10 +19,11 @@ corners or segment the page with a convolutional network
 LDRNet reports 0.986 on the occluded background 05, where the best 2015
 entries fell to 0.86 and below \cite{wu2022ldrnet,burie2015smartdoc}.
 
-Two questions remain open: which capture conditions (clutter, a hand, a page
-that leaves the frame, low contrast) break the classical assumptions, and
-whether a learned model trained on one dataset fails in the same places; and
-how accuracy and cost compare under one set of metrics and hardware.
+Two questions remain open. First, which capture conditions (clutter, a hand,
+a page that leaves the frame, low contrast) break the classical assumptions,
+and does a learned model trained on one dataset fail in the same places?
+Second, how do accuracy and cost compare under one set of metrics and
+hardware?
 
 We compare four corner detectors under one protocol. Two are classical: a contour baseline (\Mone) and a simplified
 version of the Hough-based quadrilateral search of Tropin et~al.\

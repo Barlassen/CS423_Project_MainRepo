@@ -36,7 +36,8 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 - `d81b4dc` (Barlas): raporda dört cümle sadeleştirildi (Related Work, Results, Conclusion). Anlam ve sayılar değişmedi.
 - **Model ağırlıkları yayımlandı:** DocLoc'ta ayrı `weights` dalında (M3 ve M4, üçer seed). Link README'de (`c4d82b3`, Barlas),
   giriş yapmadan indirilip denendi. Bu dal silinmesin, ana dalla birleştirilmesin.
-- **Teslim dosyaları hazır (`c4d82b3`):** rapor PDF'i ve kod ZIP'i (7,4 MB). ZIP ayrı klasöre açılıp denendi, 125 test geçti.
+- `feb90a9` (Gürsel): girişteki araştırma soruları ikiye ayrıldı, M1'in kontur kabul koşulu koddaki haliyle yazıldı. Koda göre kontrol edildi.
+- **Teslim dosyaları hazır (`feb90a9`):** rapor PDF'i ve kod ZIP'i (7,4 MB). ZIP ayrı klasöre açılıp denendi, 125 test geçti.
 - Kalanlar: LMS'e yükleme (Barlas), sunum provası. **Teslim 18 Aralık.**
 
 ## 16 Aralık

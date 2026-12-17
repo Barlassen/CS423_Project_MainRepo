@@ -18,8 +18,9 @@ the page when touching objects merge into its outer contour. Contours whose
 convex hull covers under 5\% or over 98\% of the image are discarded; the
 rest are visited by decreasing hull area. Each hull is simplified by
 Douglas-Peucker, raising the tolerance from 1\% to 10\% of the hull perimeter
-until four vertices remain. The first contour whose hull gives a convex
-quadrilateral and whose own area covers at least 97\% of it is accepted.
+until four vertices remain. The first contour whose hull simplifies to a convex
+quadrilateral that covers at least 97\% of the hull, and whose own area covers
+at least 97\% of that quadrilateral, is accepted.
 Failing that, we accept the first hull that simplifies to a convex
 quadrilateral, and otherwise the minimum-area rotated rectangle around the
 largest hull. The vertices are mapped back to the input resolution
