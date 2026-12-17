@@ -13,7 +13,7 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 | D — Tam değerlendirme | Barlas | ✅ D1-D4 |
 | E — Analiz | Cihangir | ✅ E1-E3 |
 | G — README | Herkes | ✅ G1-G3 |
-| F — Rapor | Sırayla | ✅ F1-F7 · **Sırada:** [Gürsel F8](paketler/gursel/README.md), sonra Cihangir, sonra Barlas |
+| F — Rapor | Sırayla | ✅ F1-F7 · F8: ✅ Barlas · **bekleniyor:** [Gürsel](paketler/gursel/README.md) ve [Cihangir](paketler/cihangir/README.md), sıra beklemeden |
 | Sunum | Hepimiz | — |
 
 ## 17 Aralık
@@ -21,7 +21,9 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 - **Rapor yönergeyle karşılaştırıldı, düzeltmeler DocLoc'ta (`061d9c9`, Barlas):** veri lisansı ve gizlilik bölümü
   eklendi, sonuçların desteklemediği ifadeler ve bir atıf düzeltildi. Hâlâ 9 sayfa, boş kalan yalnızca F8.
   Gürsel ve Cihangir kendi bölümlerindeki değişikliklere baksın: [notlar/03-rapor-duzeltmeleri.md](notlar/03-rapor-duzeltmeleri.md)
-- Kalanlar: F8 (üçümüz), F9 (Barlas), model ağırlıkları için link, sunum. **Teslim 18 Aralık.**
+- Barlas kendi F8 satırlarını attı (`a79c578`). **Gürsel ve Cihangir sıra beklemesin:** önce `git pull`, sonra yalnızca kendi iki satırı.
+  Ortak cümleyi ("All") Barlas en son yazar.
+- Kalanlar: F8 (Gürsel, Cihangir), F9 (Barlas), model ağırlıkları için link, sunum. **Teslim 18 Aralık.**
 
 ## 16 Aralık
 
