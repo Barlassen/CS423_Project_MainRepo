@@ -41,6 +41,14 @@ Güncel plan: [COMMIT_PLANI.md](COMMIT_PLANI.md) · Anlatımlar: [anlatim/](anla
 - **LMS'e yüklendi (Barlas, `feb90a9` sürümü).** Artık DocLoc'a commit atılmasın.
 - Kalan: sunum provası ve sunum.
 
+## 18 Aralık
+
+- Sunum yapıldı. Gürsel'in hazırladığı demo uygulaması sunumda canlı gösterildi.
+- Asistanın geri bildirimi: uygulama repoya konmasın, ama raporda sunumda gösterildiği yazsın.
+  `d9c146d` (Barlas): Sonuç'a "Demonstration" paragrafı, Katkılar'da Gürsel'e demo uygulaması.
+- PDF ve ZIP `d9c146d`'den yeniden üretildi (9 sayfa, 125 test geçti); LMS'teki dosya
+  Barlas tarafından değiştirilecek.
+
 ## 16 Aralık
 
 - Cihangir E1-E3 ve G2'yi attı, kod commit'leri bitti. 125 test geçiyor.
